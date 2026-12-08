@@ -8,7 +8,7 @@
 [![npm package](https://img.shields.io/badge/npm-gittrends--mcp%20v5.0.0-cb3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/gittrends-mcp)
 [![MCP Protocol](https://img.shields.io/badge/MCP%20Server-Official-10b981?style=for-the-badge&logo=anthropic)](guides/mcp_servers_integration.md)
 [![Research Censuses](https://img.shields.io/badge/Research%20Censuses-Open%20Data-8b5cf6?style=for-the-badge&logo=arxiv)](data/research/census_latest.json)
-![Auto-Updated](https://img.shields.io/badge/Auto--Updated-2x%20Daily%20(2026--12--07)-2ea44f?style=for-the-badge&logo=github)
+![Auto-Updated](https://img.shields.io/badge/Auto--Updated-2x%20Daily%20(2026--12--08)-2ea44f?style=for-the-badge&logo=github)
 ![License](https://img.shields.io/badge/License-MIT-bf8700?style=for-the-badge)
 
 <sub>⚡ 79,848+ Listings • 164.8M Installs • Auto-updated 2x daily via GitHub Actions • Maintained by [@jastfan](https://github.com/jastfan/github-trending)</sub>
@@ -48,20 +48,20 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 
 ## 🏆 Today's #1 Trending Breakout Project
 
-[![RinDig/icm-architect](https://opengraph.githubassets.com/1/RinDig/icm-architect)](https://github.com/RinDig/icm-architect)
+[![Niko1221/Strata](https://opengraph.githubassets.com/1/Niko1221/Strata)](https://github.com/Niko1221/Strata)
 
-> 💡 **What is it?** [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-> 🚀 **Gained today:** **+2,723 stars** | **Total Stars:** ★ 7,718 | **Topics:** `#Agent-Skills` `#Coding-Agents`
+> 💡 **What is it?** [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+> 🚀 **Gained today:** **+2,852 stars** | **Total Stars:** ★ 56,344 | **Topics:** `#Trending`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
 
 ```bash
 # Clone this breakout repository directly:
-git clone https://github.com/RinDig/icm-architect.git
+git clone https://github.com/Niko1221/Strata.git
 ```
-- **Repository URL:** [https://github.com/RinDig/icm-architect](https://github.com/RinDig/icm-architect)
-- **Owner:** `@RinDig`
+- **Repository URL:** [https://github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)
+- **Owner:** `@Niko1221`
 </details>
 
 ---
@@ -72,11 +72,11 @@ git clone https://github.com/RinDig/icm-architect.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+2,723** | ★ 7,718 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| 2 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | - | 🔥 **+1,170** | ★ 55,013 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
-| 3 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | 🔥 **+1,056** | ★ 19,782 | The Open Standard for Generative UI |
-| 4 | [**Alishahryar1/free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | `Python` | `#Coding-Agents` `#Web3` | 🔥 **+736** | ★ 77,876 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
-| 5 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | 🔥 **+702** | ★ 32,765 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 1 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | - | 🔥 **+2,852** | ★ 56,344 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| 2 | [**lukasz-madon/awesome-remote-job**](https://github.com/lukasz-madon/awesome-remote-job) | `Other` | - | 🔥 **+1,780** | ★ 54,377 | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python |
+| 3 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | 🔥 **+1,306** | ★ 20,690 | The Open Standard for Generative UI |
+| 4 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,293** | ★ 8,929 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 5 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | 🔥 **+1,026** | ★ 11,878 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/RinDig/icm-architect.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` | 🔥 **+2,723** | ★ 7,718 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| 2 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | `#AI` | 🔥 **+1,170** | ★ 55,013 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
-| 3 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | 🔥 **+1,056** | ★ 19,782 | The Open Standard for Generative UI |
-| 4 | [**Alishahryar1/free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | `Python` | `#Coding-Agents` | 🔥 **+736** | ★ 77,876 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
-| 5 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | 🔥 **+702** | ★ 32,765 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| 6 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | 🔥 **+606** | ★ 160,098 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 1 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | `#AI` | 🔥 **+2,852** | ★ 56,344 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| 2 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | 🔥 **+1,306** | ★ 20,690 | The Open Standard for Generative UI |
+| 3 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` | 🔥 **+1,293** | ★ 8,929 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 4 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | `#AI` | 🔥 **+1,026** | ★ 11,878 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 5 | [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | `JavaScript` | `#Agent-Skills` | 🔥 **+712** | ★ 105,548 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| 6 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+684** | ★ 8,581 | Autonomous Hacking Agent for Red Team |
 
 ---
 
@@ -101,86 +101,91 @@ git clone https://github.com/RinDig/icm-architect.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | - | **+1,170** | ★ 55,013 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
-| 2 | [**bitcoin/bitcoin**](https://github.com/bitcoin/bitcoin) | `C++` | - | **+276** | ★ 91,891 | Bitcoin Core integration/staging tree |
-| 3 | [**andrewyng/openworker**](https://github.com/andrewyng/openworker) | `Python` | - | **+427** | ★ 21,667 | No description provided. |
-| 4 | [**jundot/omlx**](https://github.com/jundot/omlx) | `Python` | `#Local-AI` | **+306** | ★ 24,856 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
-| 5 | [**jesdga95/basalt**](https://github.com/jesdga95/basalt) | `C++` | - | **+304** | ★ 3,652 | Local inference engine optimized for NVIDIA Blackwell |
-| 6 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | **+702** | ★ 32,765 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| 7 | [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `TypeScript` | `#MCP` `#Coding-Agents` | **+405** | ★ 61,514 | Chrome DevTools for coding agents |
-| 8 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+2,723** | ★ 7,718 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 1 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+1,293** | ★ 8,929 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 2 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | `C++` | - | **+2,852** | ★ 56,344 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| 3 | [**bitcoin/bitcoin**](https://github.com/bitcoin/bitcoin) | `C++` | - | **+573** | ★ 92,083 | Bitcoin Core integration/staging tree |
+| 4 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | **+1,306** | ★ 20,690 | The Open Standard for Generative UI |
+| 5 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | **+582** | ★ 33,108 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 6 | [**jesdga95/basalt**](https://github.com/jesdga95/basalt) | `C++` | - | **+523** | ★ 4,065 | Local inference engine optimized for NVIDIA Blackwell |
+| 7 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | **+1,026** | ★ 11,878 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 8 | [**unslothai/unsloth**](https://github.com/unslothai/unsloth) | `Python` | `#AI-Video` `#Local-AI` | **+483** | ★ 82,149 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 
-> 📂 *Explore all 12 Overall Trending repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 16 Overall Trending repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**andrewyng/openworker**](https://github.com/andrewyng/openworker) | `Python` | - | **+427** | ★ 21,667 | No description provided. |
-| 2 | [**jundot/omlx**](https://github.com/jundot/omlx) | `Python` | `#Local-AI` | **+306** | ★ 24,856 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
-| 3 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+2,723** | ★ 7,718 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| 4 | [**unslothai/unsloth**](https://github.com/unslothai/unsloth) | `Python` | `#AI-Video` `#Local-AI` | **+476** | ★ 81,828 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| 5 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+73** | ★ 8,080 | Autonomous Hacking Agent for Red Team |
-| 6 | [**figma/mcp-server-guide**](https://github.com/figma/mcp-server-guide) | `Python` | `#MCP` | **+160** | ★ 2,483 | A guide on how to use the Figma MCP server |
-| 7 | [**ashishpatel26/500-AI-Agents-Projects**](https://github.com/ashishpatel26/500-AI-Agents-Projects) | `Python` | `#Coding-Agents` | **+77** | ★ 41,154 | The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more. |
-| 8 | [**Alishahryar1/free-claude-code**](https://github.com/Alishahryar1/free-claude-code) | `Python` | `#Coding-Agents` `#Web3` | **+736** | ★ 77,876 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| 1 | [**RinDig/icm-architect**](https://github.com/RinDig/icm-architect) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+1,293** | ★ 8,929 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 2 | [**unslothai/unsloth**](https://github.com/unslothai/unsloth) | `Python` | `#AI-Video` `#Local-AI` | **+483** | ★ 82,149 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 3 | [**jundot/omlx**](https://github.com/jundot/omlx) | `Python` | `#Local-AI` | **+305** | ★ 25,032 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
+| 4 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+684** | ★ 8,581 | Autonomous Hacking Agent for Red Team |
+| 5 | [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+337** | ★ 65,303 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
+| 6 | [**andrewyng/openworker**](https://github.com/andrewyng/openworker) | `Python` | - | **+720** | ★ 21,936 | No description provided. |
+| 7 | [**ethanplusai/sellbird**](https://github.com/ethanplusai/sellbird) | `Python` | - | **+190** | ★ 8,980 | Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. |
+| 8 | [**microsoft/graphrag**](https://github.com/microsoft/graphrag) | `Python` | `#Local-AI` | **+84** | ★ 36,956 | A modular graph-based Retrieval-Augmented Generation (RAG) system |
 
-> 📂 *Explore all 14 Python repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 17 Python repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**eslint/eslint**](https://github.com/eslint/eslint) | `JavaScript` | - | **+19** | ★ 27,700 | Find and fix problems in your JavaScript code. |
-| 2 | [**jackwener/OpenCLI**](https://github.com/jackwener/OpenCLI) | `JavaScript` | `#Coding-Agents` | **+138** | ★ 31,933 | Make Any Website into CLI & Use your logged-in browser by AI agent. |
-| 3 | [**guoyue2010/lxmusic-**](https://github.com/guoyue2010/lxmusic-) | `JavaScript` | - | **+35** | ★ 7,435 | lxmusic(洛雪音乐)全网最新最全音源 |
-| 4 | [**4ian/GDevelop**](https://github.com/4ian/GDevelop) | `JavaScript` | - | **+54** | ★ 29,720 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. |
-| 5 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+51** | ★ 34,962 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| 6 | [**dataease/SQLBot**](https://github.com/dataease/SQLBot) | `JavaScript` | `#Local-AI` | **+18** | ★ 7,302 | 🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG. |
-| 7 | [**sveltejs/svelte**](https://github.com/sveltejs/svelte) | `JavaScript` | - | **+29** | ★ 90,327 | web development for the rest of us |
-| 8 | [**node-red/node-red**](https://github.com/node-red/node-red) | `JavaScript` | - | **+9** | ★ 23,955 | Low-code programming for event-driven applications |
+| 1 | [**jackwener/OpenCLI**](https://github.com/jackwener/OpenCLI) | `JavaScript` | `#Coding-Agents` | **+124** | ★ 32,246 | Make Any Website into CLI & Use your logged-in browser by AI agent. |
+| 2 | [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#AI-Video` | **+712** | ★ 105,548 | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| 3 | [**react/react**](https://github.com/react/react) | `JavaScript` | - | **+82** | ★ 252,509 | The library for web and native user interfaces. |
+| 4 | [**laoma528/awesome-zhuiju-free**](https://github.com/laoma528/awesome-zhuiju-free) | `JavaScript` | - | **+102** | ★ 17,776 | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。 |
+| 5 | [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+242** | ★ 65,029 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
+| 6 | [**OpenAEC-Foundation/open-pdf-studio**](https://github.com/OpenAEC-Foundation/open-pdf-studio) | `JavaScript` | `#Autonomous-Finance` | **+17** | ★ 1,481 | A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web. |
+| 7 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+116** | ★ 35,039 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 8 | [**Anil-matcha/Open-Generative-AI**](https://github.com/Anil-matcha/Open-Generative-AI) | `JavaScript` | `#AI-Video` `#Local-AI` | **+131** | ★ 38,138 | Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed. |
 
-> 📂 *Explore all 11 JavaScript repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 10 JavaScript repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ### 🔷 TypeScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | **+702** | ★ 32,765 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| 2 | [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `TypeScript` | `#MCP` `#Coding-Agents` | **+405** | ★ 61,514 | Chrome DevTools for coding agents |
-| 3 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | **+1,056** | ★ 19,782 | The Open Standard for Generative UI |
-| 4 | [**ArnasDon/wacrm**](https://github.com/ArnasDon/wacrm) | `TypeScript` | - | **+357** | ★ 3,726 | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. |
-| 5 | [**TauricResearch/TradingAgents**](https://github.com/TauricResearch/TradingAgents) | `TypeScript` | `#Coding-Agents` `#Autonomous-Finance` | **+161** | ★ 125,669 | TradingAgents: Towards Agentic Finance Research |
-| 6 | [**openclaw/openclaw**](https://github.com/openclaw/openclaw) | `TypeScript` | - | **+103** | ★ 395,754 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
-| 7 | [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | `TypeScript` | `#Coding-Agents` `#Web3` | **+221** | ★ 92,685 | ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. |
-| 8 | [**CodebuffAI/freebuff**](https://github.com/CodebuffAI/freebuff) | `TypeScript` | `#Coding-Agents` | **+42** | ★ 14,521 | The free coding agent |
+| 1 | [**thesysdev/openui**](https://github.com/thesysdev/openui) | `TypeScript` | `#Local-AI` | **+1,306** | ★ 20,690 | The Open Standard for Generative UI |
+| 2 | [**Infisical/infisical**](https://github.com/Infisical/infisical) | `TypeScript` | `#Coding-Agents` | **+582** | ★ 33,108 | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 3 | [**ChromeDevTools/chrome-devtools-mcp**](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `TypeScript` | `#MCP` `#Coding-Agents` | **+432** | ★ 61,795 | Chrome DevTools for coding agents |
+| 4 | [**yamadashy/repomix**](https://github.com/yamadashy/repomix) | `TypeScript` | - | **+55** | ★ 29,720 | 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more. |
+| 5 | [**upscayl/upscayl**](https://github.com/upscayl/upscayl) | `TypeScript` | - | **+145** | ★ 53,986 | 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. |
+| 6 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `TypeScript` | `#MCP` | **+50** | ★ 91,607 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| 7 | [**TanStack/router**](https://github.com/TanStack/router) | `TypeScript` | - | **+25** | ★ 15,494 | 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more). |
+| 8 | [**ruvnet/ruflo**](https://github.com/ruvnet/ruflo) | `TypeScript` | `#Coding-Agents` | **+135** | ★ 83,121 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
 
-> 📂 *Explore all 15 TypeScript repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 18 TypeScript repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**GopeedLab/gopeed**](https://github.com/GopeedLab/gopeed) | `Go` | - | **+128** | ★ 29,099 | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. |
-| 2 | [**CarterPerez-dev/Cybersecurity-Projects**](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | `Go` | `#Local-AI` `#Security` | **+20** | ★ 9,831 | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇 |
-| 3 | [**ollama/ollama**](https://github.com/ollama/ollama) | `Go` | `#AI-Video` `#Local-AI` | **+146** | ★ 189,428 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| 4 | [**henrygd/beszel**](https://github.com/henrygd/beszel) | `Go` | - | **+21** | ★ 27,928 | Lightweight server monitoring with historical data, docker stats, and alerts. |
-| 5 | [**Armur-Ai/Pentest-Swarm-AI**](https://github.com/Armur-Ai/Pentest-Swarm-AI) | `Go` | `#Coding-Agents` `#Local-AI` `#Security` | **+35** | ★ 3,441 | Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha. |
-| 6 | [**jaegertracing/jaeger**](https://github.com/jaegertracing/jaeger) | `Go` | - | **+3** | ★ 23,491 | CNCF Jaeger, a Distributed Tracing Platform |
-| 7 | [**guohuiyuan/go-music-dl**](https://github.com/guohuiyuan/go-music-dl) | `Go` | - | **+42** | ★ 7,180 | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443 |
-| 8 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | `Go` | - | **+19** | ★ 40,443 | ⚡️ Express inspired web framework written in Go |
+| 1 | [**avelino/awesome-go**](https://github.com/avelino/awesome-go) | `Go` | - | **+219** | ★ 198,236 | A curated list of awesome Go frameworks, libraries and software |
+| 2 | [**k3s-io/k3s**](https://github.com/k3s-io/k3s) | `Go` | - | **+25** | ★ 34,715 | Lightweight Kubernetes |
+| 3 | [**Asymptote-Labs/agent-beacon**](https://github.com/Asymptote-Labs/agent-beacon) | `Go` | `#Coding-Agents` | **+68** | ★ 4,195 | The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu |
+| 4 | [**techschool/simplebank**](https://github.com/techschool/simplebank) | `Go` | - | **+23** | ★ 6,862 | Backend master class: build a simple bank service in Go |
+| 5 | [**helm/helm**](https://github.com/helm/helm) | `Go` | - | **+17** | ★ 30,633 | The Kubernetes Package Manager |
+| 6 | [**jundizhou/easy-stock**](https://github.com/jundizhou/easy-stock) | `Go` | - | **+26** | ★ 2,197 | A股 AI 投研 |
+| 7 | [**SagerNet/sing-box**](https://github.com/SagerNet/sing-box) | `Go` | - | **+47** | ★ 40,684 | The universal proxy platform |
+| 8 | [**bettercap/bettercap**](https://github.com/bettercap/bettercap) | `Go` | - | **+10** | ★ 20,429 | The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks. |
 
-> 📂 *Explore all 18 Go repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 19 Go repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) | `Rust` | `#AI-Video` | **+480** | ★ 6,167 | programmatic video rendering framework that is actually fast |
-| 2 | [**donutbrowser/donutbrowser**](https://github.com/donutbrowser/donutbrowser) | `Rust` | - | **+213** | ★ 4,843 | The Most Private Anti-Detect Browser 🍩 |
-| 3 | [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | `Rust` | - | **+159** | ★ 70,833 | Truly independent web browser |
+| 1 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | **+1,026** | ★ 11,878 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 2 | [**flectar/mail**](https://github.com/flectar/mail) | `Rust` | - | **+270** | ★ 3,083 | Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. |
+| 3 | [**GeorgeXie2333/usque-app**](https://github.com/GeorgeXie2333/usque-app) | `Rust` | - | **+40** | ★ 645 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. |
+| 4 | [**trycua/cua**](https://github.com/trycua/cua) | `Rust` | `#Local-AI` | **+342** | ★ 34,946 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
+| 5 | [**trymirai/uzu**](https://github.com/trymirai/uzu) | `Rust` | - | **+24** | ★ 3,573 | A high-performance inference engine for AI models |
+| 6 | [**donutbrowser/donutbrowser**](https://github.com/donutbrowser/donutbrowser) | `Rust` | - | **+95** | ★ 4,878 | The Most Private Anti-Detect Browser 🍩 |
+| 7 | [**storytold/photocraft**](https://github.com/storytold/photocraft) | `Rust` | - | **+221** | ★ 83,569 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
+| 8 | [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) | `Rust` | `#AI-Video` | **+252** | ★ 6,334 | programmatic video rendering framework that is actually fast |
 
-> 📂 *Explore all 3 Rust repos in [`archives/2026-12/2026-12-07.md`](archives/2026-12/2026-12-07.md)*
+> 📂 *Explore all 8 Rust repos in [`archives/2026-12/2026-12-08.md`](archives/2026-12/2026-12-08.md)*
 
 ---
 
