@@ -8,7 +8,7 @@
 [![npm package](https://img.shields.io/badge/npm-gittrends--mcp%20v5.0.0-cb3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/gittrends-mcp)
 [![MCP Protocol](https://img.shields.io/badge/MCP%20Server-Official-10b981?style=for-the-badge&logo=anthropic)](guides/mcp_servers_integration.md)
 [![Research Censuses](https://img.shields.io/badge/Research%20Censuses-Open%20Data-8b5cf6?style=for-the-badge&logo=arxiv)](data/research/census_latest.json)
-![Auto-Updated](https://img.shields.io/badge/Auto--Updated-2x%20Daily%20(2026--12--12)-2ea44f?style=for-the-badge&logo=github)
+![Auto-Updated](https://img.shields.io/badge/Auto--Updated-2x%20Daily%20(2026--12--13)-2ea44f?style=for-the-badge&logo=github)
 ![License](https://img.shields.io/badge/License-MIT-bf8700?style=for-the-badge)
 
 <sub>⚡ 79,848+ Listings • 164.8M Installs • Auto-updated 2x daily via GitHub Actions • Maintained by [@jastfan](https://github.com/jastfan/github-trending)</sub>
@@ -48,20 +48,20 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 
 ## 🏆 Today's #1 Trending Breakout Project
 
-[![stablyai/orca](https://opengraph.githubassets.com/1/stablyai/orca)](https://github.com/stablyai/orca)
+[![twobirdsfly/Hentai-Park](https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park)](https://github.com/twobirdsfly/Hentai-Park)
 
-> 💡 **What is it?** [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-> 🚀 **Gained today:** **+3,266 stars** | **Total Stars:** ★ 176,249 | **Topics:** `#Coding-Agents`
+> 💡 **What is it?** [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+> 🚀 **Gained today:** **+1,618 stars** | **Total Stars:** ★ 10,067 | **Topics:** `#AI-Video` `#Local-AI`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
 
 ```bash
 # Clone this breakout repository directly:
-git clone https://github.com/stablyai/orca.git
+git clone https://github.com/twobirdsfly/Hentai-Park.git
 ```
-- **Repository URL:** [https://github.com/stablyai/orca](https://github.com/stablyai/orca)
-- **Owner:** `@stablyai`
+- **Repository URL:** [https://github.com/twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- **Owner:** `@twobirdsfly`
 </details>
 
 ---
@@ -72,11 +72,11 @@ git clone https://github.com/stablyai/orca.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+3,266** | ★ 176,249 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 2 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` `#Local-AI` | 🔥 **+1,556** | ★ 23,254 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| 3 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,501** | ★ 38,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 4 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | 🔥 **+1,422** | ★ 17,751 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 5 | [**XiaomingX/ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | `CSS` | - | 🔥 **+1,312** | ★ 12,280 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. |
+| 1 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` `#Local-AI` | 🔥 **+1,618** | ★ 10,067 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| 2 | [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | `Rust` | - | 🔥 **+1,458** | ★ 16,337 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| 3 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | 🔥 **+1,416** | ★ 86,401 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 4 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | 🔥 **+1,274** | ★ 38,041 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 5 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `JavaScript` | `#Coding-Agents` | 🔥 **+1,109** | ★ 210,791 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/stablyai/orca.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+3,266** | ★ 176,249 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 2 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` | 🔥 **+1,556** | ★ 23,254 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| 3 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,501** | ★ 38,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 4 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | `#AI` | 🔥 **+1,422** | ★ 17,751 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 5 | [**XiaomingX/ai-money-maker-handbook**](https://github.com/XiaomingX/ai-money-maker-handbook) | `CSS` | `#AI` | 🔥 **+1,312** | ★ 12,280 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. |
-| 6 | [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | `Python` | `#Coding-Agents` | 🔥 **+1,279** | ★ 70,965 | Hindsight: Agent Memory That Learns |
+| 1 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` | 🔥 **+1,618** | ★ 10,067 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| 2 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` | 🔥 **+1,416** | ★ 86,401 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 3 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | 🔥 **+1,274** | ★ 38,041 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 4 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `JavaScript` | `#Coding-Agents` | 🔥 **+1,109** | ★ 210,791 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,090** | ★ 39,417 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 6 | [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | `Python` | `#Coding-Agents` | 🔥 **+1,058** | ★ 72,049 | Hindsight: Agent Memory That Learns |
 
 ---
 
@@ -101,91 +101,89 @@ git clone https://github.com/stablyai/orca.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+468** | ★ 37,055 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| 2 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+462** | ★ 85,488 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
-| 3 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` `#Local-AI` | **+1,556** | ★ 23,254 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| 4 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `TypeScript` | `#MCP` | **+675** | ★ 93,071 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
-| 5 | [**KKKKhazix/khazix-skills**](https://github.com/KKKKhazix/khazix-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+178** | ★ 23,540 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents |
-| 6 | [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | `Python` | `#Coding-Agents` | **+1,279** | ★ 70,965 | Hindsight: Agent Memory That Learns |
-| 7 | [**forcedotcom/sf-skills**](https://github.com/forcedotcom/sf-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+213** | ★ 1,547 | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
-| 8 | [**MiniMax-AI/minimax-code**](https://github.com/MiniMax-AI/minimax-code) | `TypeScript` | - | **+413** | ★ 3,397 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 1 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+1,274** | ★ 38,041 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 2 | [**zed-industries/gpui**](https://github.com/zed-industries/gpui) | `Rust` | - | **+649** | ★ 6,098 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
+| 3 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` `#Local-AI` | **+927** | ★ 24,030 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| 4 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,090** | ★ 39,417 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 5 | [**PathOfBuildingCommunity/PathOfBuilding-PoE2**](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | `Lua` | - | **+108** | ★ 2,209 | No description provided. |
+| 6 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+1,416** | ★ 86,401 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 7 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `TypeScript` | `#MCP` | **+607** | ★ 93,630 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| 8 | [**CopilotKit/OpenBot**](https://github.com/CopilotKit/OpenBot) | `TypeScript` | `#Coding-Agents` | **+229** | ★ 15,571 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
 
-> 📂 *Explore all 15 Overall Trending repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 12 Overall Trending repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` `#Local-AI` | **+1,556** | ★ 23,254 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| 2 | [**KKKKhazix/khazix-skills**](https://github.com/KKKKhazix/khazix-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+178** | ★ 23,540 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents |
-| 3 | [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | `Python` | `#Coding-Agents` | **+1,279** | ★ 70,965 | Hindsight: Agent Memory That Learns |
-| 4 | [**forcedotcom/sf-skills**](https://github.com/forcedotcom/sf-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+213** | ★ 1,547 | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
-| 5 | [**MervinPraison/PraisonAI**](https://github.com/MervinPraison/PraisonAI) | `Python` | `#Coding-Agents` `#Local-AI` | **+24** | ★ 10,084 | Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. |
-| 6 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+470** | ★ 11,091 | Autonomous Hacking Agent for Red Team |
-| 7 | [**freqtrade/freqtrade**](https://github.com/freqtrade/freqtrade) | `Python` | `#Autonomous-Finance` `#Web3` | **+46** | ★ 57,851 | Free, open source crypto trading bot |
-| 8 | [**jamiepine/voicebox**](https://github.com/jamiepine/voicebox) | `Python` | - | **+130** | ★ 62,658 | The open-source AI voice studio. Clone, dictate, create. |
+| 1 | [**langbot-app/LangBot**](https://github.com/langbot-app/LangBot) | `Python` | `#Coding-Agents` `#Local-AI` | **+927** | ★ 24,030 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| 2 | [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) | `Python` | `#Coding-Agents` | **+342** | ★ 271,200 | The agent that grows with you |
+| 3 | [**forcedotcom/sf-skills**](https://github.com/forcedotcom/sf-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+143** | ★ 1,585 | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
+| 4 | [**KKKKhazix/khazix-skills**](https://github.com/KKKKhazix/khazix-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+320** | ★ 23,668 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents |
+| 5 | [**hindsightai/hindsight**](https://github.com/hindsightai/hindsight) | `Python` | `#Coding-Agents` | **+1,058** | ★ 72,049 | Hindsight: Agent Memory That Learns |
+| 6 | [**microsoft/TokenEconomizer**](https://github.com/microsoft/TokenEconomizer) | `Python` | `#Coding-Agents` `#Web3` | **+109** | ★ 8,984 | Experience-Driven Black-Box Cost Control for Coding Agents |
+| 7 | [**MervinPraison/PraisonAI**](https://github.com/MervinPraison/PraisonAI) | `Python` | `#Coding-Agents` `#Local-AI` | **+203** | ★ 10,134 | Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. |
+| 8 | [**NVIDIA/Megatron-LM**](https://github.com/NVIDIA/Megatron-LM) | `Python` | `#Local-AI` | **+14** | ★ 18,721 | Framework for distributed pre-training and post-training of generative AI models. |
 
-> 📂 *Explore all 18 Python repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 17 Python repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+468** | ★ 37,055 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| 2 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+462** | ★ 85,489 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
-| 3 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `JavaScript` | `#Coding-Agents` | **+643** | ★ 209,618 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| 4 | [**serhii-londar/open-source-mac-os-apps**](https://github.com/serhii-londar/open-source-mac-os-apps) | `JavaScript` | - | **+350** | ★ 52,262 | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps |
-| 5 | [**OpenWhispr/openwhispr**](https://github.com/OpenWhispr/openwhispr) | `JavaScript` | `#Local-AI` | **+86** | ★ 13,127 | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. |
-| 6 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+250** | ★ 124,247 | Production-grade engineering skills for AI coding agents. |
-| 7 | [**tiagozip/cap**](https://github.com/tiagozip/cap) | `JavaScript` | `#Coding-Agents` | **+9** | ★ 8,697 | The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in. |
-| 8 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | `JavaScript` | `#Coding-Agents` | **+218** | ★ 27,502 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
+| 1 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+1,274** | ★ 38,041 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 2 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+1,416** | ★ 86,401 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 3 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `JavaScript` | `#Coding-Agents` | **+1,109** | ★ 210,791 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| 4 | [**liyupi/ai-guide**](https://github.com/liyupi/ai-guide) | `JavaScript` | `#MCP` `#Agent-Skills` `#Coding-Agents` | **+31** | ★ 22,853 | 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站 |
+| 5 | [**serhii-londar/open-source-mac-os-apps**](https://github.com/serhii-londar/open-source-mac-os-apps) | `JavaScript` | - | **+28** | ★ 52,291 | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps |
+| 6 | [**is-a-dev/register**](https://github.com/is-a-dev/register) | `JavaScript` | - | **+59** | ★ 12,116 | Grab your own sweet-looking '.is-a.dev' subdomain. |
+| 7 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+171** | ★ 124,411 | Production-grade engineering skills for AI coding agents. |
+| 8 | [**bohr109/cs329z-learning-notes**](https://github.com/bohr109/cs329z-learning-notes) | `JavaScript` | `#Coding-Agents` | **+35** | ★ 594 | Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents. |
 
-> 📂 *Explore all 10 JavaScript repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 11 JavaScript repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ### 🔷 TypeScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `TypeScript` | `#MCP` | **+675** | ★ 93,071 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
-| 2 | [**MiniMax-AI/minimax-code**](https://github.com/MiniMax-AI/minimax-code) | `TypeScript` | - | **+413** | ★ 3,397 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
-| 3 | [**garrytan/gstack**](https://github.com/garrytan/gstack) | `TypeScript` | `#Coding-Agents` | **+265** | ★ 143,666 | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
-| 4 | [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) | `TypeScript` | `#Agent-Skills` `#Coding-Agents` | **+445** | ★ 14,488 | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. |
-| 5 | [**ahmedkhaleel2004/gitdiagram**](https://github.com/ahmedkhaleel2004/gitdiagram) | `TypeScript` | `#AI-Video` `#Local-AI` | **+111** | ★ 19,850 | Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL. |
-| 6 | [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | `TypeScript` | `#Coding-Agents` | **+202** | ★ 159,022 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
-| 7 | [**ArnasDon/wacrm**](https://github.com/ArnasDon/wacrm) | `TypeScript` | - | **+128** | ★ 4,413 | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. |
-| 8 | [**arduino/arduino-ide**](https://github.com/arduino/arduino-ide) | `TypeScript` | - | **+15** | ★ 3,511 | Arduino IDE 2.x |
+| 1 | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `TypeScript` | `#MCP` | **+607** | ★ 93,630 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| 2 | [**CopilotKit/OpenBot**](https://github.com/CopilotKit/OpenBot) | `TypeScript` | `#Coding-Agents` | **+229** | ★ 15,571 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
+| 3 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` `#Local-AI` | **+1,618** | ★ 10,067 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| 4 | [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) | `TypeScript` | `#Agent-Skills` `#Coding-Agents` | **+186** | ★ 14,648 | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. |
+| 5 | [**spin311/epic-free-games-claim**](https://github.com/spin311/epic-free-games-claim) | `TypeScript` | - | **+372** | ★ 1,261 | Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0). |
+| 6 | [**Prism-Shadow/penguin-harness**](https://github.com/Prism-Shadow/penguin-harness) | `TypeScript` | - | **+61** | ★ 3,827 | 🐧 Self-Evolving Harness OS for RSI |
+| 7 | [**EveryInc/compound-engineering-plugin**](https://github.com/EveryInc/compound-engineering-plugin) | `TypeScript` | `#Coding-Agents` | **+14** | ★ 26,439 | Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more |
+| 8 | [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | `TypeScript` | `#Coding-Agents` | **+106** | ★ 159,111 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
 
-> 📂 *Explore all 17 TypeScript repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 17 TypeScript repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**weave-os/router**](https://github.com/weave-os/router) | `Go` | `#Coding-Agents` | **+33** | ★ 6,074 | Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change. |
-| 2 | [**sundowndev/phoneinfoga**](https://github.com/sundowndev/phoneinfoga) | `Go` | - | **+21** | ★ 18,846 | Information gathering framework for phone numbers |
-| 3 | [**yetone/magpie**](https://github.com/yetone/magpie) | `Go` | `#Coding-Agents` | **+341** | ★ 47,967 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. |
-| 4 | [**HelixDB/helix-foundry**](https://github.com/HelixDB/helix-foundry) | `Go` | `#Coding-Agents` | **+95** | ★ 2,512 | Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine. |
-| 5 | [**Gentleman-Programming/engram**](https://github.com/Gentleman-Programming/engram) | `Go` | `#MCP` `#Coding-Agents` | **+18** | ★ 8,532 | Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI. |
-| 6 | [**RuoJi6/ARTEX**](https://github.com/RuoJi6/ARTEX) | `Go` | - | **+115** | ★ 3,743 | Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version. |
-| 7 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,501** | ★ 38,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 8 | [**betterleaks/betterleaks**](https://github.com/betterleaks/betterleaks) | `Go` | - | **+20** | ★ 3,308 | Find leaked secrets everywhere. |
+| 1 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,090** | ★ 39,418 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 2 | [**weave-os/router**](https://github.com/weave-os/router) | `Go` | `#Coding-Agents` | **+293** | ★ 6,343 | Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change. |
+| 3 | [**RuoJi6/ARTEX**](https://github.com/RuoJi6/ARTEX) | `Go` | - | **+99** | ★ 3,815 | Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version. |
+| 4 | [**abhinavxd/libredesk**](https://github.com/abhinavxd/libredesk) | `Go` | - | **+169** | ★ 3,771 | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
+| 5 | [**pocket-id/pocket-id**](https://github.com/pocket-id/pocket-id) | `Go` | - | **+61** | ★ 10,879 | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. |
+| 6 | [**HelixDB/helix-foundry**](https://github.com/HelixDB/helix-foundry) | `Go` | `#Coding-Agents` | **+47** | ★ 2,540 | Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine. |
+| 7 | [**zitadel/zitadel**](https://github.com/zitadel/zitadel) | `Go` | - | **+14** | ★ 15,803 | ZITADEL - Identity infrastructure, simplified for you. |
+| 8 | [**siderolabs/talos**](https://github.com/siderolabs/talos) | `Go` | - | **+7** | ★ 11,680 | Talos Linux is a modern Linux distribution built for Kubernetes. |
 
-> 📂 *Explore all 22 Go repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 23 Go repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**zed-industries/gpui**](https://github.com/zed-industries/gpui) | `Rust` | - | **+1,080** | ★ 5,536 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
-| 2 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | **+1,422** | ★ 17,751 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 3 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | `Rust` | `#AI-Video` | **+211** | ★ 107,075 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
-| 4 | [**jub0t/Concat**](https://github.com/jub0t/Concat) | `Rust` | `#MCP` | **+379** | ★ 26,551 | The open-source CapCut alternative (with MCP). |
-| 5 | [**GeorgeXie2333/usque-app**](https://github.com/GeorgeXie2333/usque-app) | `Rust` | - | **+72** | ★ 1,006 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules. |
-| 6 | [**ai-dynamo/dynamo**](https://github.com/ai-dynamo/dynamo) | `Rust` | - | **+9** | ★ 8,669 | A Datacenter Scale Distributed Inference Serving Framework |
-| 7 | [**longbridge/gpui-kit**](https://github.com/longbridge/gpui-kit) | `Rust` | - | **+74** | ★ 22,326 | Rust GUI components for building fantastic cross-platform desktop application by using GPUI. |
-| 8 | [**juspay/hyperswitch**](https://github.com/juspay/hyperswitch) | `Rust` | `#Web3` | **+106** | ★ 46,585 | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers \| Uplifts authorization with intelligent routing and revenue recovery \| Reduce payment processing costs with cost observability \| Reduces payment ops with reconciliation |
+| 1 | [**zed-industries/gpui**](https://github.com/zed-industries/gpui) | `Rust` | - | **+649** | ★ 6,098 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
+| 2 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon) | `Rust` | - | **+62** | ★ 12,134 | Minecraft 26.3 rewritten in Rust. |
+| 3 | [**harry0703/MangoDisk**](https://github.com/harry0703/MangoDisk) | `Rust` | `#Local-AI` | **+45** | ★ 6,998 | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance. |
+| 4 | [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | `Rust` | - | **+1,458** | ★ 16,337 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| 5 | [**magnitudedev/magnitude**](https://github.com/magnitudedev/magnitude) | `Rust` | - | **+837** | ★ 18,496 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 6 | [**jub0t/Concat**](https://github.com/jub0t/Concat) | `Rust` | `#MCP` | **+284** | ★ 26,950 | The open-source CapCut alternative (with MCP). |
 
-> 📂 *Explore all 9 Rust repos in [`archives/2026-12/2026-12-12.md`](archives/2026-12/2026-12-12.md)*
+> 📂 *Explore all 6 Rust repos in [`archives/2026-12/2026-12-13.md`](archives/2026-12/2026-12-13.md)*
 
 ---
 
