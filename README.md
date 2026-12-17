@@ -48,20 +48,20 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 
 ## 🏆 Today's #1 Trending Breakout Project
 
-[![BitterSecurity/Decepticon](https://opengraph.githubassets.com/1/BitterSecurity/Decepticon)](https://github.com/BitterSecurity/Decepticon)
+[![heygen-com/hyperframes](https://opengraph.githubassets.com/1/heygen-com/hyperframes)](https://github.com/heygen-com/hyperframes)
 
-> 💡 **What is it?** [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
-> 🚀 **Gained today:** **+2,614 stars** | **Total Stars:** ★ 18,243 | **Topics:** `#Coding-Agents`
+> 💡 **What is it?** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+> 🚀 **Gained today:** **+1,633 stars** | **Total Stars:** ★ 109,530 | **Topics:** `#Coding-Agents` `#AI-Video`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
 
 ```bash
 # Clone this breakout repository directly:
-git clone https://github.com/BitterSecurity/Decepticon.git
+git clone https://github.com/heygen-com/hyperframes.git
 ```
-- **Repository URL:** [https://github.com/BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-- **Owner:** `@BitterSecurity`
+- **Repository URL:** [https://github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- **Owner:** `@heygen-com`
 </details>
 
 ---
@@ -72,11 +72,11 @@ git clone https://github.com/BitterSecurity/Decepticon.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+2,614** | ★ 18,243 | Autonomous Hacking Agent for Red Team |
-| 2 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` `#AI-Video` | 🔥 **+2,118** | ★ 108,962 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
-| 3 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` `#Local-AI` | 🔥 **+1,859** | ★ 18,773 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,313** | ★ 349,928 | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,276** | ★ 44,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 1 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` `#AI-Video` | 🔥 **+1,633** | ★ 109,530 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| 2 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+1,432** | ★ 18,891 | Autonomous Hacking Agent for Red Team |
+| 3 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,341** | ★ 350,603 | Skills for Real Engineers. Straight from my .agents directory. |
+| 4 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | 🔥 **+1,270** | ★ 72,236 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 5 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | 🔥 **+1,245** | ★ 502,702 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/BitterSecurity/Decepticon.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+2,614** | ★ 18,243 | Autonomous Hacking Agent for Red Team |
-| 2 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,118** | ★ 108,962 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
-| 3 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` | 🔥 **+1,859** | ★ 18,773 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,313** | ★ 349,928 | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,276** | ★ 44,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 6 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | 🔥 **+794** | ★ 41,856 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 1 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` | 🔥 **+1,633** | ★ 109,530 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| 2 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+1,432** | ★ 18,891 | Autonomous Hacking Agent for Red Team |
+| 3 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,341** | ★ 350,603 | Skills for Real Engineers. Straight from my .agents directory. |
+| 4 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | 🔥 **+1,270** | ★ 72,236 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 5 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | `#AI` | 🔥 **+1,238** | ★ 11,015 | OpenAI Plugins |
+| 6 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | 🔥 **+670** | ★ 2,839 | Cinematic launch films and motion design from code, directed by your coding agent. |
 
 ---
 
@@ -101,90 +101,91 @@ git clone https://github.com/BitterSecurity/Decepticon.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+620** | ★ 10,398 | OpenAI Plugins |
-| 2 | [**danieldaeschle/rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | `Rust` | - | **+825** | ★ 2,727 | A fast, native Microsoft Teams chat client. |
-| 3 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` `#AI-Video` | **+2,118** | ★ 108,962 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
-| 4 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | **+753** | ★ 71,608 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 5 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,313** | ★ 349,928 | Skills for Real Engineers. Straight from my .agents directory. |
-| 6 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+2,614** | ★ 18,243 | Autonomous Hacking Agent for Red Team |
-| 7 | [**Zaneris/passenger**](https://github.com/Zaneris/passenger) | `C#` | `#MCP` `#Coding-Agents` | **+523** | ★ 1,964 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. |
-| 8 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon) | `Rust` | - | **+1,040** | ★ 14,943 | Minecraft 26.3 rewritten in Rust. |
+| 1 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+1,238** | ★ 11,015 | OpenAI Plugins |
+| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,341** | ★ 350,603 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | **+1,270** | ★ 72,236 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 4 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+242** | ★ 5,825 | Skills for the Gemini API, SDK and model/agent interactions |
+| 5 | [**danieldaeschle/rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | `Rust` | - | **+669** | ★ 2,982 | A fast, native Microsoft Teams chat client. |
+| 6 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | `Go` | - | **+388** | ★ 40,905 | ⚡️ Express inspired web framework written in Go |
+| 7 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+264** | ★ 65,149 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
+| 8 | [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) | `Go` | `#Local-AI` | **+366** | ★ 40,740 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
 
-> 📂 *Explore all 12 Overall Trending repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 11 Overall Trending repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+2,614** | ★ 18,243 | Autonomous Hacking Agent for Red Team |
-| 2 | [**jamwithai/production-agentic-rag-course**](https://github.com/jamwithai/production-agentic-rag-course) | `Python` | `#Coding-Agents` | **+173** | ★ 11,022 | No description provided. |
-| 3 | [**vllm-project/vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | `Python` | - | **+6** | ★ 3,410 | Community maintained hardware plugin for vLLM on Huawei Ascend |
-| 4 | [**beenuar/AiSOC**](https://github.com/beenuar/AiSOC) | `Python` | `#MCP` `#Coding-Agents` `#Security` | **+54** | ★ 9,044 | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. |
-| 5 | [**wshobson/agents**](https://github.com/wshobson/agents) | `Python` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | **+221** | ★ 43,858 | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
-| 6 | [**wagtail/wagtail**](https://github.com/wagtail/wagtail) | `Python` | - | **+9** | ★ 20,781 | A Django content management system focused on flexibility and user experience |
-| 7 | [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) | `Python` | - | **+196** | ★ 38,327 | Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork |
-| 8 | [**google-research/timesfm**](https://github.com/google-research/timesfm) | `Python` | - | **+50** | ★ 36,455 | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. |
+| 1 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+242** | ★ 5,825 | Skills for the Gemini API, SDK and model/agent interactions |
+| 2 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+264** | ★ 65,149 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
+| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+1,432** | ★ 18,891 | Autonomous Hacking Agent for Red Team |
+| 4 | [**vllm-project/vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | `Python` | - | **+157** | ★ 3,449 | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 5 | [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) | `Python` | - | **+84** | ★ 38,369 | Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork |
+| 6 | [**MemPalace/mempalace**](https://github.com/MemPalace/mempalace) | `Python` | - | **+18** | ★ 60,980 | The best-benchmarked open-source AI memory system. And it's free. |
+| 7 | [**Wan-Video/Wan2.1**](https://github.com/Wan-Video/Wan2.1) | `Python` | `#AI-Video` `#Local-AI` | **+50** | ★ 17,718 | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 8 | [**jamwithai/production-agentic-rag-course**](https://github.com/jamwithai/production-agentic-rag-course) | `Python` | `#Coding-Agents` | **+442** | ★ 11,136 | No description provided. |
 
-> 📂 *Explore all 12 Python repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 9 Python repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+620** | ★ 10,399 | OpenAI Plugins |
-| 2 | [**mksglu/context-mode**](https://github.com/mksglu/context-mode) | `JavaScript` | `#Coding-Agents` | **+794** | ★ 41,856 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| 3 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+364** | ★ 125,347 | Production-grade engineering skills for AI coding agents. |
-| 4 | [**maboloshi/github-chinese**](https://github.com/maboloshi/github-chinese) | `JavaScript` | - | **+148** | ★ 41,114 | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
-| 5 | [**jonobr1/two.js**](https://github.com/jonobr1/two.js) | `JavaScript` | - | **+55** | ★ 9,016 | A renderer agnostic two-dimensional drawing api for the web |
-| 6 | [**mattdesl/gifenc**](https://github.com/mattdesl/gifenc) | `JavaScript` | - | **+48** | ★ 589 | fast GIF encoding |
-| 7 | [**DefiLlama/DefiLlama-Adapters**](https://github.com/DefiLlama/DefiLlama-Adapters) | `JavaScript` | - | - | ★ 1,287 | No description provided. |
+| 1 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+1,238** | ★ 11,015 | OpenAI Plugins |
+| 2 | [**openai/community-plugins**](https://github.com/openai/community-plugins) | `JavaScript` | - | **+13** | ★ 65 | No description provided. |
+| 3 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+229** | ★ 125,455 | Production-grade engineering skills for AI coding agents. |
+| 4 | [**poteto/hiring-without-whiteboards**](https://github.com/poteto/hiring-without-whiteboards) | `JavaScript` | - | **+91** | ★ 54,360 | ⭐️ Companies that don't have a broken hiring process |
+| 5 | [**soumatheusgomes/vibe-coding-toolkit**](https://github.com/soumatheusgomes/vibe-coding-toolkit) | `JavaScript` | `#Coding-Agents` | **+6** | ★ 2,683 | A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. |
+| 6 | [**gaotianliuyun/gao**](https://github.com/gaotianliuyun/gao) | `JavaScript` | - | **+26** | ★ 8,443 | FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。 |
+| 7 | [**jaisurya-dev-art/rigby2d**](https://github.com/jaisurya-dev-art/rigby2d) | `JavaScript` | `#MCP` `#AI-Video` | **+19** | ★ 605 | Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs |
+| 8 | [**PenglongHuang/chinese-novelist-skill**](https://github.com/PenglongHuang/chinese-novelist-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+41** | ★ 6,483 | 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill |
 
-> 📂 *Explore all 7 JavaScript repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 12 JavaScript repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ### 🔷 TypeScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` `#AI-Video` | **+2,118** | ★ 108,962 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
-| 2 | [**twobirdsfly/Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park) | `TypeScript` | `#AI-Video` `#Local-AI` | **+1,859** | ★ 18,773 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| 3 | [**motiondivision/motion**](https://github.com/motiondivision/motion) | `TypeScript` | - | **+120** | ★ 36,789 | A modern animation library for React and JavaScript |
-| 4 | [**jitsi/jitsi-meet**](https://github.com/jitsi/jitsi-meet) | `TypeScript` | `#AI-Video` | **+14** | ★ 30,440 | Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. |
-| 5 | [**ionic-team/ionic-framework**](https://github.com/ionic-team/ionic-framework) | `TypeScript` | - | **+6** | ★ 52,816 | A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript. |
-| 6 | [**sqfcyily/deva**](https://github.com/sqfcyily/deva) | `TypeScript` | `#Coding-Agents` | **+82** | ★ 2,381 | 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 |
-| 7 | [**elastic/kibana**](https://github.com/elastic/kibana) | `TypeScript` | - | **+4** | ★ 21,432 | Your window into all of your data |
-| 8 | [**konvajs/konva**](https://github.com/konvajs/konva) | `TypeScript` | - | **+59** | ★ 15,311 | Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export. |
+| 1 | [**clash-verge-rev/clash-verge-rev**](https://github.com/clash-verge-rev/clash-verge-rev) | `TypeScript` | - | **+339** | ★ 165,426 | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience |
+| 2 | [**mermaid-js/mermaid**](https://github.com/mermaid-js/mermaid) | `TypeScript` | `#Local-AI` | **+52** | ★ 91,556 | Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown |
+| 3 | [**yikart/AiToEarn**](https://github.com/yikart/AiToEarn) | `TypeScript` | - | **+215** | ★ 29,847 | Let's use AI to Earn! |
+| 4 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | **+1,245** | ★ 502,702 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
+| 5 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | **+670** | ★ 2,839 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 6 | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `TypeScript` | `#Coding-Agents` `#AI-Video` | **+1,633** | ★ 109,530 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| 7 | [**Expensify/App**](https://github.com/Expensify/App) | `TypeScript` | `#Local-AI` `#Autonomous-Finance` | **+5** | ★ 5,138 | Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code. |
+| 8 | [**CodeWithCJ/SparkyFitness**](https://github.com/CodeWithCJ/SparkyFitness) | `TypeScript` | - | **+157** | ★ 7,410 | SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. |
 
-> 📂 *Explore all 13 TypeScript repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 15 TypeScript repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) | `Go` | `#Local-AI` | **+48** | ★ 40,575 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
-| 2 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | `Go` | - | **+33** | ★ 40,767 | ⚡️ Express inspired web framework written in Go |
-| 3 | [**grafana/grafana**](https://github.com/grafana/grafana) | `Go` | `#AI-Video` | **+19** | ★ 78,574 | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. |
-| 4 | [**cockroachdb/cockroach**](https://github.com/cockroachdb/cockroach) | `Go` | - | **+4** | ★ 32,674 | CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. |
-| 5 | [**moby/moby**](https://github.com/moby/moby) | `Go` | `#Local-AI` | **+8** | ★ 72,391 | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems |
-| 6 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,276** | ★ 44,292 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 7 | [**sirupsen/logrus**](https://github.com/sirupsen/logrus) | `Go` | - | - | ★ 25,773 | Structured, pluggable logging for Go. |
-| 8 | [**NdoleStudio/httpsms**](https://github.com/NdoleStudio/httpsms) | `Go` | - | **+11** | ★ 7,331 | Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. |
+| 1 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | `Go` | - | **+388** | ★ 40,904 | ⚡️ Express inspired web framework written in Go |
+| 2 | [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) | `Go` | `#Local-AI` | **+366** | ★ 40,740 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
+| 3 | [**komari-monitor/komari**](https://github.com/komari-monitor/komari) | `Go` | - | **+41** | ★ 7,713 | A simple server monitor tool. |
+| 4 | [**skyhook-io/radar**](https://github.com/skyhook-io/radar) | `Go` | `#MCP` `#Coding-Agents` | **+17** | ★ 4,479 | The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. |
+| 5 | [**vxcontrol/pentagi**](https://github.com/vxcontrol/pentagi) | `Go` | `#Coding-Agents` `#Security` | **+91** | ★ 36,416 | Fully autonomous AI Agents system capable of performing complex penetration testing tasks |
+| 6 | [**seaweedfs/seaweedfs**](https://github.com/seaweedfs/seaweedfs) | `Go` | - | **+25** | ★ 36,634 | SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. |
+| 7 | [**traefik/traefik**](https://github.com/traefik/traefik) | `Go` | - | **+20** | ★ 65,998 | The Cloud Native Application Proxy |
+| 8 | [**yetone/magpie**](https://github.com/yetone/magpie) | `Go` | `#Coding-Agents` | **+407** | ★ 49,867 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. |
 
-> 📂 *Explore all 23 Go repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 20 Go repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**danieldaeschle/rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | `Rust` | - | **+825** | ★ 2,727 | A fast, native Microsoft Teams chat client. |
-| 2 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon) | `Rust` | - | **+1,040** | ★ 14,943 | Minecraft 26.3 rewritten in Rust. |
-| 3 | [**ardia-browser/ardia**](https://github.com/ardia-browser/ardia) | `Rust` | `#Coding-Agents` | **+166** | ★ 4,500 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
-| 4 | [**t8y2/dbx**](https://github.com/t8y2/dbx) | `Rust` | `#MCP` | **+191** | ★ 33,651 | lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. \| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 |
-| 5 | [**CapSoftware/Cap**](https://github.com/CapSoftware/Cap) | `Rust` | - | **+65** | ★ 26,698 | Open source Loom alternative. Beautiful, shareable screen recordings. |
-| 6 | [**AlexsJones/llmfit**](https://github.com/AlexsJones/llmfit) | `Rust` | - | **+222** | ★ 41,382 | Hundreds of models & providers. One command to find what runs on your hardware. |
-| 7 | [**serde-rs/serde**](https://github.com/serde-rs/serde) | `Rust` | - | **+21** | ★ 11,163 | Serialization framework for Rust |
-| 8 | [**rustdesk/rustdesk**](https://github.com/rustdesk/rustdesk) | `Rust` | - | **+237** | ★ 135,876 | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. |
+| 1 | [**danieldaeschle/rusty-teams**](https://github.com/danieldaeschle/rusty-teams) | `Rust` | - | **+669** | ★ 2,982 | A fast, native Microsoft Teams chat client. |
+| 2 | [**degenview/degenview**](https://github.com/degenview/degenview) | `Rust` | `#Autonomous-Finance` | **+26** | ★ 459 | Open-source TradingView alternative with Pine script support |
+| 3 | [**t8y2/dbx**](https://github.com/t8y2/dbx) | `Rust` | `#MCP` | **+226** | ★ 33,766 | lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. \| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 |
+| 4 | [**storytold/pdfcraft**](https://github.com/storytold/pdfcraft) | `Rust` | - | **+199** | ★ 23,759 | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
+| 5 | [**ardia-browser/ardia**](https://github.com/ardia-browser/ardia) | `Rust` | `#Coding-Agents` | **+146** | ★ 4,590 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
+| 6 | [**Automattic/harper**](https://github.com/Automattic/harper) | `Rust` | `#Local-AI` | **+36** | ★ 18,462 | Offline, privacy-first grammar checker. Fast, open-source, Rust-powered |
+| 7 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon) | `Rust` | - | **+644** | ★ 15,111 | Minecraft 26.3 rewritten in Rust. |
+| 8 | [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | `Rust` | `#AI-Video` | **+319** | ★ 5,347 | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. |
 
-> 📂 *Explore all 12 Rust repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
+> 📂 *Explore all 10 Rust repos in [`archives/2026-12/2026-12-17.md`](archives/2026-12/2026-12-17.md)*
 
 ---
 
