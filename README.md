@@ -48,20 +48,20 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 
 ## 🏆 Today's #1 Trending Breakout Project
 
-[![stablyai/orca](https://opengraph.githubassets.com/1/stablyai/orca)](https://github.com/stablyai/orca)
+[![Leonxlnx/cinetic](https://opengraph.githubassets.com/1/Leonxlnx/cinetic)](https://github.com/Leonxlnx/cinetic)
 
-> 💡 **What is it?** [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-> 🚀 **Gained today:** **+2,729 stars** | **Total Stars:** ★ 194,896 | **Topics:** `#Coding-Agents`
+> 💡 **What is it?** [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — Cinematic launch films and motion design from code, directed by your coding agent.
+> 🚀 **Gained today:** **+1,319 stars** | **Total Stars:** ★ 4,941 | **Topics:** `#Coding-Agents`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
 
 ```bash
 # Clone this breakout repository directly:
-git clone https://github.com/stablyai/orca.git
+git clone https://github.com/Leonxlnx/cinetic.git
 ```
-- **Repository URL:** [https://github.com/stablyai/orca](https://github.com/stablyai/orca)
-- **Owner:** `@stablyai`
+- **Repository URL:** [https://github.com/Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+- **Owner:** `@Leonxlnx`
 </details>
 
 ---
@@ -72,11 +72,11 @@ git clone https://github.com/stablyai/orca.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,729** | ★ 194,896 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,243** | ★ 352,232 | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | 🔥 **+1,184** | ★ 73,723 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 4 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | 🔥 **+1,163** | ★ 504,119 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 5 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | 🔥 **+1,136** | ★ 12,079 | OpenAI Plugins |
+| 1 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | 🔥 **+1,319** | ★ 4,941 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,170** | ★ 352,812 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | 🔥 **+598** | ★ 10,945 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 4 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+464** | ★ 6,945 | Skills for the Gemini API, SDK and model/agent interactions |
+| 5 | [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | 🔥 **+438** | ★ 131,284 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/stablyai/orca.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,729** | ★ 194,896 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,243** | ★ 352,232 | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | 🔥 **+1,184** | ★ 73,723 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 4 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | `#AI` | 🔥 **+1,136** | ★ 12,079 | OpenAI Plugins |
-| 5 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` | 🔥 **+718** | ★ 6,659 | Skills for the Gemini API, SDK and model/agent interactions |
-| 6 | [**obra/superpowers**](https://github.com/obra/superpowers) | `Shell` | `#Agent-Skills` | 🔥 **+712** | ★ 340,524 | An agentic skills framework & software development methodology that works. |
+| 1 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | 🔥 **+1,319** | ★ 4,941 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,170** | ★ 352,812 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | 🔥 **+598** | ★ 10,945 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 4 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` | 🔥 **+464** | ★ 6,945 | Skills for the Gemini API, SDK and model/agent interactions |
+| 5 | [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) | `JavaScript` | `#Agent-Skills` | 🔥 **+438** | ★ 131,284 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
+| 6 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | `#AI` | 🔥 **+434** | ★ 12,234 | OpenAI Plugins |
 
 ---
 
@@ -101,88 +101,91 @@ git clone https://github.com/stablyai/orca.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,243** | ★ 352,232 | Skills for Real Engineers. Straight from my .agents directory. |
-| 2 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | **+677** | ★ 4,239 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 3 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+1,136** | ★ 12,079 | OpenAI Plugins |
-| 4 | [**php/php-src**](https://github.com/php/php-src) | `C` | - | **+24** | ★ 42,004 | The PHP Interpreter |
-| 5 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+718** | ★ 6,659 | Skills for the Gemini API, SDK and model/agent interactions |
-| 6 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+719** | ★ 65,896 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
-| 7 | [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | `HTML` | `#Coding-Agents` | **+1,184** | ★ 73,723 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 8 | [**obra/superpowers**](https://github.com/obra/superpowers) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+712** | ★ 340,524 | An agentic skills framework & software development methodology that works. |
+| 1 | [**google/GNM**](https://github.com/google/GNM) | `Python` | - | **+329** | ★ 2,634 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 2 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | **+1,319** | ★ 4,941 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 3 | [**sickn33/agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | `Python` | `#MCP` `#Agent-Skills` `#Coding-Agents` | **+83** | ★ 51,978 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 4 | [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core) | `JavaScript` | `#MCP` `#Coding-Agents` `#Local-AI` | **+12** | ★ 361 | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
+| 5 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,170** | ★ 352,812 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+383** | ★ 66,089 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
+| 7 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | **+598** | ★ 10,945 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 8 | [**NVIDIA/physicsnemo**](https://github.com/NVIDIA/physicsnemo) | `Python` | - | **+305** | ★ 4,035 | PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
 
-> 📂 *Explore all 13 Overall Trending repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 14 Overall Trending repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+718** | ★ 6,659 | Skills for the Gemini API, SDK and model/agent interactions |
-| 2 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+719** | ★ 65,896 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
-| 3 | [**vllm-project/vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | `Python` | - | **+22** | ★ 3,528 | Community maintained hardware plugin for vLLM on Huawei Ascend |
-| 4 | [**NVIDIA/physicsnemo**](https://github.com/NVIDIA/physicsnemo) | `Python` | - | **+38** | ★ 3,869 | PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
-| 5 | [**anthropics/claude-plugins-official**](https://github.com/anthropics/claude-plugins-official) | `Python` | - | **+75** | ★ 50,191 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
-| 6 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | `Python` | - | **+74** | ★ 65,300 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] |
-| 7 | [**HKUDS/Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | `Python` | `#Coding-Agents` `#Autonomous-Finance` | **+62** | ★ 40,266 | "Vibe-Trading: Your Personal Trading Agent" |
-| 8 | [**0x4m4/hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | `Python` | `#MCP` `#Coding-Agents` `#Local-AI` | **+654** | ★ 15,326 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
+| 1 | [**google/GNM**](https://github.com/google/GNM) | `Python` | - | **+329** | ★ 2,634 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 2 | [**sickn33/agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | `Python` | `#MCP` `#Agent-Skills` `#Coding-Agents` | **+83** | ★ 51,978 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 3 | [**commaai/openpilot**](https://github.com/commaai/openpilot) | `Python` | - | **+383** | ★ 66,089 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
+| 4 | [**NVIDIA/physicsnemo**](https://github.com/NVIDIA/physicsnemo) | `Python` | - | **+305** | ★ 4,035 | PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
+| 5 | [**0x4m4/hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | `Python` | `#MCP` `#Coding-Agents` `#Local-AI` | **+334** | ★ 15,559 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
+| 6 | [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+464** | ★ 6,945 | Skills for the Gemini API, SDK and model/agent interactions |
+| 7 | [**HKUDS/Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | `Python` | `#Coding-Agents` `#Autonomous-Finance` | **+241** | ★ 40,502 | "Vibe-Trading: Your Personal Trading Agent" |
+| 8 | [**FlashML-org/FreeToken**](https://github.com/FlashML-org/FreeToken) | `Python` | `#Web3` | **+73** | ★ 18,085 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
 
-> 📂 *Explore all 12 Python repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 14 Python repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+1,136** | ★ 12,079 | OpenAI Plugins |
-| 2 | [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | **+620** | ★ 131,083 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
-| 3 | [**maboloshi/github-chinese**](https://github.com/maboloshi/github-chinese) | `JavaScript` | - | **+162** | ★ 41,428 | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
-| 4 | [**piotrmocko/mzd-v74-tweaks**](https://github.com/piotrmocko/mzd-v74-tweaks) | `JavaScript` | - | **+9** | ★ 83 | A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including themes, menus, HUD navigation, Android Auto, Apple CarPlay, and driving conveniences. |
-| 5 | [**chinese-poetry/chinese-poetry**](https://github.com/chinese-poetry/chinese-poetry) | `JavaScript` | - | **+72** | ★ 54,862 | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。 |
+| 1 | [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core) | `JavaScript` | `#MCP` `#Coding-Agents` `#Local-AI` | **+12** | ★ 361 | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
+| 2 | [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | **+438** | ★ 131,284 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
+| 3 | [**openai/plugins**](https://github.com/openai/plugins) | `JavaScript` | - | **+434** | ★ 12,234 | OpenAI Plugins |
+| 4 | [**nodejs/node**](https://github.com/nodejs/node) | `JavaScript` | - | **+48** | ★ 122,614 | Node.js JavaScript runtime ✨🐢🚀✨ |
+| 5 | [**Neet-Nestor/Telegram-Media-Downloader**](https://github.com/Neet-Nestor/Telegram-Media-Downloader) | `JavaScript` | `#AI-Video` | **+27** | ★ 7,118 | A script allowing you to download images and videos from Telegram web even if the group restricts downloading. |
+| 6 | [**Javis603/token-monitor**](https://github.com/Javis603/token-monitor) | `JavaScript` | `#Coding-Agents` `#Local-AI` `#Web3` | **+76** | ★ 4,748 | Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more. |
+| 7 | [**chinese-poetry/chinese-poetry**](https://github.com/chinese-poetry/chinese-poetry) | `JavaScript` | - | **+17** | ★ 54,878 | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。 |
+| 8 | [**helloyanis/age-verification-bypass**](https://github.com/helloyanis/age-verification-bypass) | `JavaScript` | - | **+121** | ★ 1,793 | Extension to bypass age verification on some websites |
 
-> 📂 *Explore all 5 JavaScript repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 9 JavaScript repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ### 🔷 TypeScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | **+677** | ★ 4,239 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 2 | [**cloudflare/cloudflare-os**](https://github.com/cloudflare/cloudflare-os) | `TypeScript` | `#Coding-Agents` | **+22** | ★ 12,101 | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. |
-| 3 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | **+1,163** | ★ 504,119 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 4 | [**YishenTu/claudian**](https://github.com/YishenTu/claudian) | `TypeScript` | `#Coding-Agents` | **+9** | ★ 16,326 | An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault. |
-| 5 | [**monid-ai/monid**](https://github.com/monid-ai/monid) | `TypeScript` | `#Coding-Agents` | **+41** | ★ 5,998 | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 |
-| 6 | [**yikart/AiToEarn**](https://github.com/yikart/AiToEarn) | `TypeScript` | - | **+481** | ★ 30,348 | Let's use AI to Earn! |
-| 7 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | **+2,729** | ★ 194,896 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 8 | [**vega-org/vega-app**](https://github.com/vega-org/vega-app) | `TypeScript` | - | **+4** | ★ 1,828 | A app to Play, Stream or Cast Media for andorid. |
+| 1 | [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | `TypeScript` | `#Coding-Agents` | **+1,319** | ★ 4,941 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 2 | [**immich-app/immich**](https://github.com/immich-app/immich) | `TypeScript` | `#AI-Video` | **+197** | ★ 122,125 | High performance self-hosted photo and video management solution. |
+| 3 | [**pascalorg/editor**](https://github.com/pascalorg/editor) | `TypeScript` | `#MCP` `#Coding-Agents` | **+58** | ★ 26,386 | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. |
+| 4 | [**CodebuffAI/freebuff**](https://github.com/CodebuffAI/freebuff) | `TypeScript` | `#Coding-Agents` | **+57** | ★ 14,909 | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. |
+| 5 | [**yikart/AiToEarn**](https://github.com/yikart/AiToEarn) | `TypeScript` | - | **+248** | ★ 30,472 | Let's use AI to Earn! |
+| 6 | [**ag-ui-protocol/ag-ui**](https://github.com/ag-ui-protocol/ag-ui) | `TypeScript` | `#Coding-Agents` | **+105** | ★ 23,120 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| 7 | [**westpoint-io/mimik**](https://github.com/westpoint-io/mimik) | `TypeScript` | - | **+261** | ★ 2,679 | 🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖 |
+| 8 | [**hoppscotch/hoppscotch**](https://github.com/hoppscotch/hoppscotch) | `TypeScript` | `#Local-AI` | **+9** | ★ 81,156 | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia |
 
-> 📂 *Explore all 15 TypeScript repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 13 TypeScript repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) | `Go` | `#Local-AI` | **+323** | ★ 41,146 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
-| 2 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | `Go` | - | **+209** | ★ 41,094 | ⚡️ Express inspired web framework written in Go |
-| 3 | [**traefik/traefik**](https://github.com/traefik/traefik) | `Go` | - | **+23** | ★ 66,022 | The Cloud Native Application Proxy |
-| 4 | [**skydive-project/skydive**](https://github.com/skydive-project/skydive) | `Go` | - | **+59** | ★ 3,105 | An open source real-time network topology and protocols analyzer |
-| 5 | [**trufflesecurity/trufflehog**](https://github.com/trufflesecurity/trufflehog) | `Go` | - | **+31** | ★ 30,202 | Find, verify, and analyze leaked credentials |
-| 6 | [**Wei-Shaw/sub2api**](https://github.com/Wei-Shaw/sub2api) | `Go` | - | **+74** | ★ 47,736 | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。 |
-| 7 | [**golang/go**](https://github.com/golang/go) | `Go` | - | **+55** | ★ 138,346 | The Go programming language |
-| 8 | [**kedacore/keda**](https://github.com/kedacore/keda) | `Go` | `#Local-AI` | **+3** | ★ 10,788 | KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes |
+| 1 | [**aquasecurity/trivy**](https://github.com/aquasecurity/trivy) | `Go` | `#Local-AI` | **+242** | ★ 41,209 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
+| 2 | [**mudler/LocalAI**](https://github.com/mudler/LocalAI) | `Go` | `#AI-Video` | **+27** | ★ 50,968 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. |
+| 3 | [**betterleaks/betterleaks**](https://github.com/betterleaks/betterleaks) | `Go` | - | **+128** | ★ 3,572 | Find leaked secrets everywhere. |
+| 4 | [**Armur-Ai/Pentest-Swarm-AI**](https://github.com/Armur-Ai/Pentest-Swarm-AI) | `Go` | `#Coding-Agents` `#Local-AI` `#Security` | **+113** | ★ 3,736 | Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha. |
+| 5 | [**go-vikunja/vikunja**](https://github.com/go-vikunja/vikunja) | `Go` | - | **+13** | ★ 6,398 | The task manager you actually own. |
+| 6 | [**HuskerMinion/techo5**](https://github.com/HuskerMinion/techo5) | `Go` | `#Local-AI` | **+42** | ★ 1,264 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates. |
+| 7 | [**agentscope-ai/AgentTeams**](https://github.com/agentscope-ai/AgentTeams) | `Go` | `#Coding-Agents` | **+14** | ★ 6,370 | An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. |
+| 8 | [**krishnassh/gophertube**](https://github.com/krishnassh/gophertube) | `Go` | `#AI-Video` | **+117** | ★ 1,016 | A modern terminal user interface for searching and watching YouTube videos using mpv and chafa. |
 
-> 📂 *Explore all 19 Go repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 22 Go repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | **+24** | ★ 10,666 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| 2 | [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | `Rust` | `#Coding-Agents` | **+418** | ★ 128,214 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| 3 | [**ardia-browser/ardia**](https://github.com/ardia-browser/ardia) | `Rust` | `#Coding-Agents` | **+185** | ★ 4,804 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
-| 4 | [**trycua/cua**](https://github.com/trycua/cua) | `Rust` | `#Local-AI` | **+123** | ★ 36,357 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. |
-| 5 | [**grapedjuice/ytm-rs**](https://github.com/grapedjuice/ytm-rs) | `Rust` | - | **+92** | ★ 5,144 | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. |
-| 6 | [**longbridge/nsh**](https://github.com/longbridge/nsh) | `Rust` | - | **+155** | ★ 5,119 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
-| 7 | [**akitaonrails/ai-memory**](https://github.com/akitaonrails/ai-memory) | `Rust` | `#Coding-Agents` | **+43** | ★ 17,139 | Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors |
-| 8 | [**oxc-project/oxc**](https://github.com/oxc-project/oxc) | `Rust` | - | **+26** | ★ 23,913 | ⚓ A collection of high-performance JavaScript tools. |
+| 1 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | **+598** | ★ 10,945 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 2 | [**anomalyco/opencode**](https://github.com/anomalyco/opencode) | `Rust` | `#Coding-Agents` | **+337** | ★ 234,452 | The open source coding agent. |
+| 3 | [**cube-js/cube**](https://github.com/cube-js/cube) | `Rust` | - | **+113** | ★ 21,598 | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics |
+| 4 | [**ardia-browser/ardia**](https://github.com/ardia-browser/ardia) | `Rust` | `#Coding-Agents` | **+122** | ★ 4,875 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
+| 5 | [**longbridge/nsh**](https://github.com/longbridge/nsh) | `Rust` | - | **+124** | ★ 5,185 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
+| 6 | [**degenview/degenview**](https://github.com/degenview/degenview) | `Rust` | `#Autonomous-Finance` | **+50** | ★ 554 | Open-source TradingView alternative with Pine Script & MT5 support |
+| 7 | [**FortoGraphy/prism-download-manager**](https://github.com/FortoGraphy/prism-download-manager) | `Rust` | `#AI-Video` | **+236** | ★ 5,834 | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume. |
+| 8 | [**huggingface/tokenizers**](https://github.com/huggingface/tokenizers) | `Rust` | `#Web3` | **+14** | ★ 11,437 | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production |
 
-> 📂 *Explore all 14 Rust repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
+> 📂 *Explore all 9 Rust repos in [`archives/2026-12/2026-12-19.md`](archives/2026-12/2026-12-19.md)*
 
 ---
 
