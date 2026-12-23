@@ -1,0 +1,3806 @@
+{
+  "updated_at": "2026-12-23T06:15:51.844676+00:00",
+  "date": "2026-12-23",
+  "repo": "jastfan/github-trending",
+  "categories": {
+    "Overall Trending": [
+      {
+        "owner": "NVIDIA",
+        "name": "NOCA",
+        "full_name": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "total_stars": "9,435",
+        "total_forks": "811",
+        "stars_today_text": "2,518 stars today",
+        "stars_today": 2518,
+        "built_by": [
+          {
+            "username": "abhipi",
+            "avatar": "https://avatars.githubusercontent.com/u/75244191?s=40&v=4"
+          },
+          {
+            "username": "samsat701",
+            "avatar": "https://avatars.githubusercontent.com/u/145064993?s=40&v=4"
+          },
+          {
+            "username": "ljoenvidia",
+            "avatar": "https://avatars.githubusercontent.com/u/185442770?s=40&v=4"
+          },
+          {
+            "username": "samirn-dev",
+            "avatar": "https://avatars.githubusercontent.com/u/266802867?s=40&v=4"
+          },
+          {
+            "username": "sanjsomayajula",
+            "avatar": "https://avatars.githubusercontent.com/u/173739430?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "google",
+        "name": "GNM",
+        "full_name": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "og_image": "https://opengraph.githubassets.com/1/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "total_stars": "8,453",
+        "total_forks": "765",
+        "stars_today_text": "2,312 stars today",
+        "stars_today": 2312,
+        "built_by": [
+          {
+            "username": "gaspardzoss",
+            "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4"
+          },
+          {
+            "username": "bednarikjan",
+            "avatar": "https://avatars.githubusercontent.com/u/5279482?s=40&v=4"
+          },
+          {
+            "username": "mircom-g",
+            "avatar": "https://avatars.githubusercontent.com/u/296568301?s=40&v=4"
+          },
+          {
+            "username": "alexanderwaldin",
+            "avatar": "https://avatars.githubusercontent.com/u/3314985?s=40&v=4"
+          },
+          {
+            "username": "winbergs",
+            "avatar": "https://avatars.githubusercontent.com/u/26604270?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "deepseek-ai",
+        "name": "3FS",
+        "full_name": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "og_image": "https://opengraph.githubassets.com/1/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "total_stars": "12,268",
+        "total_forks": "1,296",
+        "stars_today_text": "568 stars today",
+        "stars_today": 568,
+        "built_by": [
+          {
+            "username": "mrin9",
+            "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4"
+          },
+          {
+            "username": "nautaa",
+            "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&v=4"
+          },
+          {
+            "username": "yigitkucuk",
+            "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "google",
+        "name": "skills",
+        "full_name": "google/skills",
+        "url": "https://github.com/google/skills",
+        "og_image": "https://opengraph.githubassets.com/1/google/skills",
+        "description": "Agent Skills for Google products and technologies",
+        "language": "Python",
+        "total_stars": "26,835",
+        "total_forks": "2,234",
+        "stars_today_text": "117 stars today",
+        "stars_today": 117,
+        "built_by": [
+          {
+            "username": "cloud-ix-copybara",
+            "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4"
+          },
+          {
+            "username": "holtskinner",
+            "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4"
+          },
+          {
+            "username": "rsamborski",
+            "avatar": "https://avatars.githubusercontent.com/u/1068280?s=40&v=4"
+          },
+          {
+            "username": "martinvarelaj",
+            "avatar": "https://avatars.githubusercontent.com/u/52255361?s=40&v=4"
+          },
+          {
+            "username": "helloeve",
+            "avatar": "https://avatars.githubusercontent.com/u/2510012?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "sickn33",
+        "name": "agentic-awesome-skills",
+        "full_name": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "og_image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+        "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "total_stars": "54,329",
+        "total_forks": "7,785",
+        "stars_today_text": "828 stars today",
+        "stars_today": 828,
+        "built_by": [
+          {
+            "username": "sickn33",
+            "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "sck000",
+            "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4"
+          },
+          {
+            "username": "WHOISABHISHEKADHIKARI",
+            "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP",
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "HKUDS",
+        "name": "Vibe-Trading",
+        "full_name": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "og_image": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "total_stars": "42,630",
+        "total_forks": "6,763",
+        "stars_today_text": "838 stars today",
+        "stars_today": 838,
+        "built_by": [
+          {
+            "username": "warren618",
+            "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4"
+          },
+          {
+            "username": "shadowinlife",
+            "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&v=4"
+          },
+          {
+            "username": "he-yufeng",
+            "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents",
+          "Autonomous-Finance"
+        ]
+      },
+      {
+        "owner": "NVIDIA",
+        "name": "garak",
+        "full_name": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "total_stars": "12,636",
+        "total_forks": "1,883",
+        "stars_today_text": "1,025 stars today",
+        "stars_today": 1025,
+        "built_by": [
+          {
+            "username": "leondz",
+            "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&v=4"
+          },
+          {
+            "username": "jmartin-tech",
+            "avatar": "https://avatars.githubusercontent.com/u/7873740?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "patriciapampanelli",
+            "avatar": "https://avatars.githubusercontent.com/u/38949950?s=40&v=4"
+          },
+          {
+            "username": "erickgalinkin",
+            "avatar": "https://avatars.githubusercontent.com/u/43585941?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI",
+          "Security"
+        ]
+      },
+      {
+        "owner": "google-research",
+        "name": "harness2",
+        "full_name": "google-research/harness2",
+        "url": "https://github.com/google-research/harness2",
+        "og_image": "https://opengraph.githubassets.com/1/google-research/harness2",
+        "description": "No description provided.",
+        "language": "Python",
+        "total_stars": "32,617",
+        "total_forks": "3,218",
+        "stars_today_text": "510 stars today",
+        "stars_today": 510,
+        "built_by": [
+          {
+            "username": "rux001",
+            "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4"
+          },
+          {
+            "username": "cuizy3",
+            "avatar": "https://avatars.githubusercontent.com/u/25800973?s=40&v=4"
+          },
+          {
+            "username": "leo922oel",
+            "avatar": "https://avatars.githubusercontent.com/u/62026044?s=40&v=4"
+          },
+          {
+            "username": "anmolg1997",
+            "avatar": "https://avatars.githubusercontent.com/u/68013660?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "alibaba",
+        "name": "open-code-review",
+        "full_name": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "og_image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "total_stars": "60,109",
+        "total_forks": "4,658",
+        "stars_today_text": "63 stars today",
+        "stars_today": 63,
+        "built_by": [
+          {
+            "username": "lizhengfeng101",
+            "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4"
+          },
+          {
+            "username": "wu21-web",
+            "avatar": "https://avatars.githubusercontent.com/u/149216116?s=40&v=4"
+          },
+          {
+            "username": "chethanuk",
+            "avatar": "https://avatars.githubusercontent.com/u/16241795?s=40&v=4"
+          },
+          {
+            "username": "Qiyuanqiii",
+            "avatar": "https://avatars.githubusercontent.com/u/267806965?s=40&v=4"
+          },
+          {
+            "username": "stay-foolish-forever",
+            "avatar": "https://avatars.githubusercontent.com/u/61303077?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "openhackai",
+        "name": "OpenHack",
+        "full_name": "openhackai/OpenHack",
+        "url": "https://github.com/openhackai/OpenHack",
+        "og_image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "total_stars": "5,190",
+        "total_forks": "801",
+        "stars_today_text": "1,089 stars today",
+        "stars_today": 1089,
+        "built_by": [
+          {
+            "username": "ananay",
+            "avatar": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4"
+          },
+          {
+            "username": "kartikk-k",
+            "avatar": "https://avatars.githubusercontent.com/u/88406357?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Security"
+        ]
+      },
+      {
+        "owner": "MengTo",
+        "name": "Skills",
+        "full_name": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "og_image": "https://opengraph.githubassets.com/1/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "total_stars": "13,283",
+        "total_forks": "1,399",
+        "stars_today_text": "920 stars today",
+        "stars_today": 920,
+        "built_by": [
+          {
+            "username": "MengTo",
+            "avatar": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "codex",
+            "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "1jehuang",
+        "name": "jcode",
+        "full_name": "1jehuang/jcode",
+        "url": "https://github.com/1jehuang/jcode",
+        "og_image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "total_stars": "23,801",
+        "total_forks": "2,782",
+        "stars_today_text": "338 stars today",
+        "stars_today": 338,
+        "built_by": [
+          {
+            "username": "1jehuang",
+            "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "SiavZ",
+            "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4"
+          },
+          {
+            "username": "gdamprint-cmyk",
+            "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "twbs",
+        "name": "bootstrap",
+        "full_name": "twbs/bootstrap",
+        "url": "https://github.com/twbs/bootstrap",
+        "og_image": "https://opengraph.githubassets.com/1/twbs/bootstrap",
+        "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+        "language": "JavaScript",
+        "total_stars": "175,476",
+        "total_forks": "78,585",
+        "stars_today_text": "22 stars today",
+        "stars_today": 22,
+        "built_by": [
+          {
+            "username": "mdo",
+            "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4"
+          },
+          {
+            "username": "cvrebert",
+            "avatar": "https://avatars.githubusercontent.com/u/419884?s=40&v=4"
+          },
+          {
+            "username": "XhmikosR",
+            "avatar": "https://avatars.githubusercontent.com/u/349621?s=40&v=4"
+          },
+          {
+            "username": "fat",
+            "avatar": "https://avatars.githubusercontent.com/u/169705?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "nextlevelbuilder",
+        "name": "ui-ux-pro-max-skill",
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "og_image": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "total_stars": "167,624",
+        "total_forks": "17,532",
+        "stars_today_text": "432 stars today",
+        "stars_today": 432,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "viettranx",
+            "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4"
+          },
+          {
+            "username": "mrgoonie",
+            "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4"
+          },
+          {
+            "username": "clark-cant",
+            "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4"
+          },
+          {
+            "username": "fivvvvvv",
+            "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills"
+        ]
+      },
+      {
+        "owner": "fastrepl",
+        "name": "anarlog",
+        "full_name": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "og_image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "total_stars": "13,399",
+        "total_forks": "1,013",
+        "stars_today_text": "802 stars today",
+        "stars_today": 802,
+        "built_by": [
+          {
+            "username": "yujonglee",
+            "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4"
+          },
+          {
+            "username": "ComputelessComputer",
+            "avatar": "https://avatars.githubusercontent.com/u/63365510?s=40&v=4"
+          },
+          {
+            "username": "devin-ai-integration",
+            "avatar": "https://avatars.githubusercontent.com/in/811515?s=40&v=4"
+          },
+          {
+            "username": "duckduckhero",
+            "avatar": "https://avatars.githubusercontent.com/u/16167972?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "earendil-works",
+        "name": "pi",
+        "full_name": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "og_image": "https://opengraph.githubassets.com/1/earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "language": "TypeScript",
+        "total_stars": "128,656",
+        "total_forks": "16,730",
+        "stars_today_text": "321 stars today",
+        "stars_today": 321,
+        "built_by": [
+          {
+            "username": "badlogic",
+            "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4"
+          },
+          {
+            "username": "mitsuhiko",
+            "avatar": "https://avatars.githubusercontent.com/u/7396?s=40&v=4"
+          },
+          {
+            "username": "christianklotz",
+            "avatar": "https://avatars.githubusercontent.com/u/69443?s=40&v=4"
+          },
+          {
+            "username": "davidbrai",
+            "avatar": "https://avatars.githubusercontent.com/u/351026?s=40&v=4"
+          },
+          {
+            "username": "cristinaponcela",
+            "avatar": "https://avatars.githubusercontent.com/u/140309543?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "Jakubantalik",
+        "name": "transitions.dev",
+        "full_name": "Jakubantalik/transitions.dev",
+        "url": "https://github.com/Jakubantalik/transitions.dev",
+        "og_image": "https://opengraph.githubassets.com/1/Jakubantalik/transitions.dev",
+        "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+        "language": "HTML",
+        "total_stars": "7,596",
+        "total_forks": "359",
+        "stars_today_text": "127 stars today",
+        "stars_today": 127,
+        "built_by": [
+          {
+            "username": "Jakubantalik",
+            "avatar": "https://avatars.githubusercontent.com/u/14873517?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "vitejs",
+        "name": "vite",
+        "full_name": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite",
+        "og_image": "https://opengraph.githubassets.com/1/vitejs/vite",
+        "description": "Next generation frontend tooling. It's fast!",
+        "language": "TypeScript",
+        "total_stars": "84,862",
+        "total_forks": "9,339",
+        "stars_today_text": "42 stars today",
+        "stars_today": 42,
+        "built_by": [
+          {
+            "username": "sapphi-red",
+            "avatar": "https://avatars.githubusercontent.com/u/49056869?s=40&v=4"
+          },
+          {
+            "username": "yyx990803",
+            "avatar": "https://avatars.githubusercontent.com/u/499550?s=40&v=4"
+          },
+          {
+            "username": "patak-cat",
+            "avatar": "https://avatars.githubusercontent.com/u/583075?s=40&v=4"
+          },
+          {
+            "username": "bluwy",
+            "avatar": "https://avatars.githubusercontent.com/u/34116392?s=40&v=4"
+          },
+          {
+            "username": "renovate",
+            "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "Leonxlnx",
+        "name": "cinetic",
+        "full_name": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "og_image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "total_stars": "10,750",
+        "total_forks": "665",
+        "stars_today_text": "1,949 stars today",
+        "stars_today": 1949,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "Leonxlnx",
+            "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&v=4"
+          },
+          {
+            "username": "ThomasKirst",
+            "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&v=4"
+          },
+          {
+            "username": "mogheess",
+            "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "hacksider",
+        "name": "Deep-Live-Cam",
+        "full_name": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "og_image": "https://opengraph.githubassets.com/1/hacksider/Deep-Live-Cam",
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "total_stars": "100,898",
+        "total_forks": "14,763",
+        "stars_today_text": "417 stars today",
+        "stars_today": 417,
+        "built_by": [
+          {
+            "username": "hacksider",
+            "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4"
+          },
+          {
+            "username": "KRSHH",
+            "avatar": "https://avatars.githubusercontent.com/u/136873090?s=40&v=4"
+          },
+          {
+            "username": "kier007",
+            "avatar": "https://avatars.githubusercontent.com/u/8604601?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "maxwbuckley",
+            "avatar": "https://avatars.githubusercontent.com/u/4339561?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video"
+        ]
+      }
+    ],
+    "Python": [
+      {
+        "owner": "NVIDIA",
+        "name": "NOCA",
+        "full_name": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "total_stars": "9,435",
+        "total_forks": "811",
+        "stars_today_text": "2,518 stars today",
+        "stars_today": 2518,
+        "built_by": [
+          {
+            "username": "abhipi",
+            "avatar": "https://avatars.githubusercontent.com/u/75244191?s=40&v=4"
+          },
+          {
+            "username": "samsat701",
+            "avatar": "https://avatars.githubusercontent.com/u/145064993?s=40&v=4"
+          },
+          {
+            "username": "ljoenvidia",
+            "avatar": "https://avatars.githubusercontent.com/u/185442770?s=40&v=4"
+          },
+          {
+            "username": "samirn-dev",
+            "avatar": "https://avatars.githubusercontent.com/u/266802867?s=40&v=4"
+          },
+          {
+            "username": "sanjsomayajula",
+            "avatar": "https://avatars.githubusercontent.com/u/173739430?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "google",
+        "name": "GNM",
+        "full_name": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "og_image": "https://opengraph.githubassets.com/1/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "total_stars": "8,453",
+        "total_forks": "765",
+        "stars_today_text": "2,312 stars today",
+        "stars_today": 2312,
+        "built_by": [
+          {
+            "username": "gaspardzoss",
+            "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4"
+          },
+          {
+            "username": "bednarikjan",
+            "avatar": "https://avatars.githubusercontent.com/u/5279482?s=40&v=4"
+          },
+          {
+            "username": "mircom-g",
+            "avatar": "https://avatars.githubusercontent.com/u/296568301?s=40&v=4"
+          },
+          {
+            "username": "alexanderwaldin",
+            "avatar": "https://avatars.githubusercontent.com/u/3314985?s=40&v=4"
+          },
+          {
+            "username": "winbergs",
+            "avatar": "https://avatars.githubusercontent.com/u/26604270?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "google",
+        "name": "skills",
+        "full_name": "google/skills",
+        "url": "https://github.com/google/skills",
+        "og_image": "https://opengraph.githubassets.com/1/google/skills",
+        "description": "Agent Skills for Google products and technologies",
+        "language": "Python",
+        "total_stars": "26,835",
+        "total_forks": "2,234",
+        "stars_today_text": "117 stars today",
+        "stars_today": 117,
+        "built_by": [
+          {
+            "username": "cloud-ix-copybara",
+            "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4"
+          },
+          {
+            "username": "holtskinner",
+            "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4"
+          },
+          {
+            "username": "rsamborski",
+            "avatar": "https://avatars.githubusercontent.com/u/1068280?s=40&v=4"
+          },
+          {
+            "username": "martinvarelaj",
+            "avatar": "https://avatars.githubusercontent.com/u/52255361?s=40&v=4"
+          },
+          {
+            "username": "helloeve",
+            "avatar": "https://avatars.githubusercontent.com/u/2510012?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "sickn33",
+        "name": "agentic-awesome-skills",
+        "full_name": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "og_image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+        "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "total_stars": "54,329",
+        "total_forks": "7,785",
+        "stars_today_text": "828 stars today",
+        "stars_today": 828,
+        "built_by": [
+          {
+            "username": "sickn33",
+            "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "sck000",
+            "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4"
+          },
+          {
+            "username": "WHOISABHISHEKADHIKARI",
+            "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP",
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "HKUDS",
+        "name": "Vibe-Trading",
+        "full_name": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "og_image": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "total_stars": "42,630",
+        "total_forks": "6,763",
+        "stars_today_text": "838 stars today",
+        "stars_today": 838,
+        "built_by": [
+          {
+            "username": "warren618",
+            "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4"
+          },
+          {
+            "username": "shadowinlife",
+            "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&v=4"
+          },
+          {
+            "username": "he-yufeng",
+            "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents",
+          "Autonomous-Finance"
+        ]
+      },
+      {
+        "owner": "NVIDIA",
+        "name": "garak",
+        "full_name": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "total_stars": "12,636",
+        "total_forks": "1,883",
+        "stars_today_text": "1,025 stars today",
+        "stars_today": 1025,
+        "built_by": [
+          {
+            "username": "leondz",
+            "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&v=4"
+          },
+          {
+            "username": "jmartin-tech",
+            "avatar": "https://avatars.githubusercontent.com/u/7873740?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "patriciapampanelli",
+            "avatar": "https://avatars.githubusercontent.com/u/38949950?s=40&v=4"
+          },
+          {
+            "username": "erickgalinkin",
+            "avatar": "https://avatars.githubusercontent.com/u/43585941?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI",
+          "Security"
+        ]
+      },
+      {
+        "owner": "google-research",
+        "name": "harness2",
+        "full_name": "google-research/harness2",
+        "url": "https://github.com/google-research/harness2",
+        "og_image": "https://opengraph.githubassets.com/1/google-research/harness2",
+        "description": "No description provided.",
+        "language": "Python",
+        "total_stars": "32,617",
+        "total_forks": "3,218",
+        "stars_today_text": "510 stars today",
+        "stars_today": 510,
+        "built_by": [
+          {
+            "username": "rux001",
+            "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4"
+          },
+          {
+            "username": "cuizy3",
+            "avatar": "https://avatars.githubusercontent.com/u/25800973?s=40&v=4"
+          },
+          {
+            "username": "leo922oel",
+            "avatar": "https://avatars.githubusercontent.com/u/62026044?s=40&v=4"
+          },
+          {
+            "username": "anmolg1997",
+            "avatar": "https://avatars.githubusercontent.com/u/68013660?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "nextlevelbuilder",
+        "name": "ui-ux-pro-max-skill",
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "og_image": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "total_stars": "167,624",
+        "total_forks": "17,532",
+        "stars_today_text": "432 stars today",
+        "stars_today": 432,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "viettranx",
+            "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4"
+          },
+          {
+            "username": "mrgoonie",
+            "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4"
+          },
+          {
+            "username": "clark-cant",
+            "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4"
+          },
+          {
+            "username": "fivvvvvv",
+            "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills"
+        ]
+      },
+      {
+        "owner": "hacksider",
+        "name": "Deep-Live-Cam",
+        "full_name": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "og_image": "https://opengraph.githubassets.com/1/hacksider/Deep-Live-Cam",
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "total_stars": "100,898",
+        "total_forks": "14,763",
+        "stars_today_text": "417 stars today",
+        "stars_today": 417,
+        "built_by": [
+          {
+            "username": "hacksider",
+            "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4"
+          },
+          {
+            "username": "KRSHH",
+            "avatar": "https://avatars.githubusercontent.com/u/136873090?s=40&v=4"
+          },
+          {
+            "username": "kier007",
+            "avatar": "https://avatars.githubusercontent.com/u/8604601?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "maxwbuckley",
+            "avatar": "https://avatars.githubusercontent.com/u/4339561?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video"
+        ]
+      },
+      {
+        "owner": "sirkirby",
+        "name": "unifi-mcp",
+        "full_name": "sirkirby/unifi-mcp",
+        "url": "https://github.com/sirkirby/unifi-mcp",
+        "og_image": "https://opengraph.githubassets.com/1/sirkirby/unifi-mcp",
+        "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
+        "language": "Python",
+        "total_stars": "1,463",
+        "total_forks": "200",
+        "stars_today_text": "62 stars today",
+        "stars_today": 62,
+        "built_by": [
+          {
+            "username": "sirkirby",
+            "avatar": "https://avatars.githubusercontent.com/u/740137?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "rmaher001",
+            "avatar": "https://avatars.githubusercontent.com/u/53508749?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP"
+        ]
+      },
+      {
+        "owner": "ZhuLinsen",
+        "name": "daily_stock_analysis",
+        "full_name": "ZhuLinsen/daily_stock_analysis",
+        "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+        "og_image": "https://opengraph.githubassets.com/1/ZhuLinsen/daily_stock_analysis",
+        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "language": "Python",
+        "total_stars": "78,571",
+        "total_forks": "60,348",
+        "stars_today_text": "568 stars today",
+        "stars_today": 568,
+        "built_by": [
+          {
+            "username": "ZhuLinsen",
+            "avatar": "https://avatars.githubusercontent.com/u/42829555?s=40&v=4"
+          },
+          {
+            "username": "massif-01",
+            "avatar": "https://avatars.githubusercontent.com/u/176381099?s=40&v=4"
+          },
+          {
+            "username": "freesme",
+            "avatar": "https://avatars.githubusercontent.com/u/56824280?s=40&v=4"
+          },
+          {
+            "username": "Activer007",
+            "avatar": "https://avatars.githubusercontent.com/u/30621586?s=40&v=4"
+          },
+          {
+            "username": "birdxs",
+            "avatar": "https://avatars.githubusercontent.com/u/36181736?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "NVIDIA",
+        "name": "TensorRT-LLM",
+        "full_name": "NVIDIA/TensorRT-LLM",
+        "url": "https://github.com/NVIDIA/TensorRT-LLM",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/TensorRT-LLM",
+        "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+        "language": "Python",
+        "total_stars": "15,345",
+        "total_forks": "3,069",
+        "stars_today_text": "14 stars today",
+        "stars_today": 14,
+        "built_by": [
+          {
+            "username": "tensorrt-cicd",
+            "avatar": "https://avatars.githubusercontent.com/u/90828364?s=40&v=4"
+          },
+          {
+            "username": "trtllm-agent",
+            "avatar": "https://avatars.githubusercontent.com/u/296075020?s=40&v=4"
+          },
+          {
+            "username": "xinhe-nv",
+            "avatar": "https://avatars.githubusercontent.com/u/200704525?s=40&v=4"
+          },
+          {
+            "username": "kaiyux",
+            "avatar": "https://avatars.githubusercontent.com/u/26294424?s=40&v=4"
+          },
+          {
+            "username": "EmmaQiaoCh",
+            "avatar": "https://avatars.githubusercontent.com/u/49423675?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "QwenLM",
+        "name": "Qwen3-TTS",
+        "full_name": "QwenLM/Qwen3-TTS",
+        "url": "https://github.com/QwenLM/Qwen3-TTS",
+        "og_image": "https://opengraph.githubassets.com/1/QwenLM/Qwen3-TTS",
+        "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
+        "language": "Python",
+        "total_stars": "15,394",
+        "total_forks": "1,960",
+        "stars_today_text": "72 stars today",
+        "stars_today": 72,
+        "built_by": [
+          {
+            "username": "wangxiongts",
+            "avatar": "https://avatars.githubusercontent.com/u/22543219?s=40&v=4"
+          },
+          {
+            "username": "vasqu",
+            "avatar": "https://avatars.githubusercontent.com/u/73884904?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "lcy362",
+        "name": "agnes-video-generator",
+        "full_name": "lcy362/agnes-video-generator",
+        "url": "https://github.com/lcy362/agnes-video-generator",
+        "og_image": "https://opengraph.githubassets.com/1/lcy362/agnes-video-generator",
+        "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+        "language": "Python",
+        "total_stars": "1,327",
+        "total_forks": "441",
+        "stars_today_text": "75 stars today",
+        "stars_today": 75,
+        "built_by": [
+          {
+            "username": "lcy362",
+            "avatar": "https://avatars.githubusercontent.com/u/5205437?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          },
+          {
+            "username": "Khaled97Sho",
+            "avatar": "https://avatars.githubusercontent.com/u/306802937?s=40&v=4"
+          },
+          {
+            "username": "p-w",
+            "avatar": "https://avatars.githubusercontent.com/u/1020226?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "mvanhorn",
+        "name": "last30days-skill",
+        "full_name": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "og_image": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "total_stars": "86,898",
+        "total_forks": "7,743",
+        "stars_today_text": "315 stars today",
+        "stars_today": 315,
+        "built_by": [
+          {
+            "username": "mvanhorn",
+            "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "tmchow",
+            "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4"
+          },
+          {
+            "username": "iliaal",
+            "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "MDX-Tom",
+        "name": "gpt-instruct",
+        "full_name": "MDX-Tom/gpt-instruct",
+        "url": "https://github.com/MDX-Tom/gpt-instruct",
+        "og_image": "https://opengraph.githubassets.com/1/MDX-Tom/gpt-instruct",
+        "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
+        "language": "Python",
+        "total_stars": "13,079",
+        "total_forks": "1,655",
+        "stars_today_text": "93 stars today",
+        "stars_today": 93,
+        "built_by": [
+          {
+            "username": "MDX-Tom",
+            "avatar": "https://avatars.githubusercontent.com/u/6468993?s=40&v=4"
+          },
+          {
+            "username": "Dongkun-Wang",
+            "avatar": "https://avatars.githubusercontent.com/u/44702105?s=40&v=4"
+          },
+          {
+            "username": "RockingSisyphus",
+            "avatar": "https://avatars.githubusercontent.com/u/49829857?s=40&v=4"
+          },
+          {
+            "username": "hyoubunken",
+            "avatar": "https://avatars.githubusercontent.com/u/238648844?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "usestrix",
+        "name": "strix",
+        "full_name": "usestrix/strix",
+        "url": "https://github.com/usestrix/strix",
+        "og_image": "https://opengraph.githubassets.com/1/usestrix/strix",
+        "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+        "language": "Python",
+        "total_stars": "81,773",
+        "total_forks": "9,600",
+        "stars_today_text": "215 stars today",
+        "stars_today": 215,
+        "built_by": [
+          {
+            "username": "0xallam",
+            "avatar": "https://avatars.githubusercontent.com/u/49919286?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "bearsyankees",
+            "avatar": "https://avatars.githubusercontent.com/u/46074070?s=40&v=4"
+          },
+          {
+            "username": "devin-ai-integration",
+            "avatar": "https://avatars.githubusercontent.com/in/811515?s=40&v=4"
+          },
+          {
+            "username": "yoni-at-strix",
+            "avatar": "https://avatars.githubusercontent.com/u/304540511?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI",
+          "Security"
+        ]
+      },
+      {
+        "owner": "K-Dense-AI",
+        "name": "scientific-agent-skills",
+        "full_name": "K-Dense-AI/scientific-agent-skills",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "og_image": "https://opengraph.githubassets.com/1/K-Dense-AI/scientific-agent-skills",
+        "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+        "language": "Python",
+        "total_stars": "61,425",
+        "total_forks": "5,352",
+        "stars_today_text": "155 stars today",
+        "stars_today": 155,
+        "built_by": [
+          {
+            "username": "timothykassis",
+            "avatar": "https://avatars.githubusercontent.com/u/9168908?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "borealBytes",
+            "avatar": "https://avatars.githubusercontent.com/u/206480607?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      }
+    ],
+    "JavaScript": [
+      {
+        "owner": "twbs",
+        "name": "bootstrap",
+        "full_name": "twbs/bootstrap",
+        "url": "https://github.com/twbs/bootstrap",
+        "og_image": "https://opengraph.githubassets.com/1/twbs/bootstrap",
+        "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+        "language": "JavaScript",
+        "total_stars": "175,476",
+        "total_forks": "78,585",
+        "stars_today_text": "22 stars today",
+        "stars_today": 22,
+        "built_by": [
+          {
+            "username": "mdo",
+            "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4"
+          },
+          {
+            "username": "cvrebert",
+            "avatar": "https://avatars.githubusercontent.com/u/419884?s=40&v=4"
+          },
+          {
+            "username": "XhmikosR",
+            "avatar": "https://avatars.githubusercontent.com/u/349621?s=40&v=4"
+          },
+          {
+            "username": "fat",
+            "avatar": "https://avatars.githubusercontent.com/u/169705?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "affaan-m",
+        "name": "ECC",
+        "full_name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "og_image": "https://opengraph.githubassets.com/1/affaan-m/ECC",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "language": "JavaScript",
+        "total_stars": "327,023",
+        "total_forks": "47,722",
+        "stars_today_text": "593 stars today",
+        "stars_today": 593,
+        "built_by": [
+          {
+            "username": "affaan-m",
+            "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4"
+          },
+          {
+            "username": "haelyra",
+            "avatar": "https://avatars.githubusercontent.com/u/49814733?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "montjeffrey",
+            "avatar": "https://avatars.githubusercontent.com/u/24193489?s=40&v=4"
+          },
+          {
+            "username": "Afloat16",
+            "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents",
+          "Security"
+        ]
+      },
+      {
+        "owner": "HiveForensics-AI",
+        "name": "knolo-core",
+        "full_name": "HiveForensics-AI/knolo-core",
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "og_image": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "language": "JavaScript",
+        "total_stars": "1,355",
+        "total_forks": "383",
+        "stars_today_text": "224 stars today",
+        "stars_today": 224,
+        "built_by": [
+          {
+            "username": "The3seus",
+            "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4"
+          },
+          {
+            "username": "HiveForensicsAI",
+            "avatar": "https://avatars.githubusercontent.com/u/55617089?s=40&v=4"
+          },
+          {
+            "username": "newgodev",
+            "avatar": "https://avatars.githubusercontent.com/u/229359664?s=40&v=4"
+          },
+          {
+            "username": "mahdikarray",
+            "avatar": "https://avatars.githubusercontent.com/u/80113774?s=40&v=4"
+          },
+          {
+            "username": "Bxsi-ai",
+            "avatar": "https://avatars.githubusercontent.com/u/363481377?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP",
+          "Coding-Agents",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "openai",
+        "name": "codex-plugin-cc",
+        "full_name": "openai/codex-plugin-cc",
+        "url": "https://github.com/openai/codex-plugin-cc",
+        "og_image": "https://opengraph.githubassets.com/1/openai/codex-plugin-cc",
+        "description": "Use Codex from Claude Code to review code or delegate tasks.",
+        "language": "JavaScript",
+        "total_stars": "36,129",
+        "total_forks": "2,513",
+        "stars_today_text": "26 stars today",
+        "stars_today": 26,
+        "built_by": [
+          {
+            "username": "dkundel-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4"
+          },
+          {
+            "username": "VOIDXAI",
+            "avatar": "https://avatars.githubusercontent.com/u/267589254?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "xiaolai",
+            "avatar": "https://avatars.githubusercontent.com/u/152970?s=40&v=4"
+          },
+          {
+            "username": "zeta987",
+            "avatar": "https://avatars.githubusercontent.com/u/126369952?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "wheresryan22",
+        "name": "anatomy",
+        "full_name": "wheresryan22/anatomy",
+        "url": "https://github.com/wheresryan22/anatomy",
+        "og_image": "https://opengraph.githubassets.com/1/wheresryan22/anatomy",
+        "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+        "language": "JavaScript",
+        "total_stars": "32,720",
+        "total_forks": "2,813",
+        "stars_today_text": "340 stars today",
+        "stars_today": 340,
+        "built_by": [
+          {
+            "username": "wheresryan22",
+            "avatar": "https://avatars.githubusercontent.com/u/96392276?s=40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "aakash-kharb",
+            "avatar": "https://avatars.githubusercontent.com/u/195881503?s=40&v=4"
+          },
+          {
+            "username": "zintaen",
+            "avatar": "https://avatars.githubusercontent.com/u/9297971?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "InukaAsith",
+        "name": "TwinDesk",
+        "full_name": "InukaAsith/TwinDesk",
+        "url": "https://github.com/InukaAsith/TwinDesk",
+        "og_image": "https://opengraph.githubassets.com/1/InukaAsith/TwinDesk",
+        "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+        "language": "JavaScript",
+        "total_stars": "7,586",
+        "total_forks": "651",
+        "stars_today_text": "143 stars today",
+        "stars_today": 143,
+        "built_by": [
+          {
+            "username": "InukaAsith",
+            "avatar": "https://avatars.githubusercontent.com/u/70461117?s=40&v=4"
+          },
+          {
+            "username": "icariantk",
+            "avatar": "https://avatars.githubusercontent.com/u/2768693?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "sitharapunchihewa",
+            "avatar": "https://avatars.githubusercontent.com/u/199495357?s=40&v=4"
+          },
+          {
+            "username": "alexfoxtm",
+            "avatar": "https://avatars.githubusercontent.com/u/228959921?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "bohr109",
+        "name": "cs329z-learning-notes",
+        "full_name": "bohr109/cs329z-learning-notes",
+        "url": "https://github.com/bohr109/cs329z-learning-notes",
+        "og_image": "https://opengraph.githubassets.com/1/bohr109/cs329z-learning-notes",
+        "description": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.",
+        "language": "JavaScript",
+        "total_stars": "833",
+        "total_forks": "74",
+        "stars_today_text": "33 stars today",
+        "stars_today": 33,
+        "built_by": [
+          {
+            "username": "bohr109",
+            "avatar": "https://avatars.githubusercontent.com/u/45831880?s=40&v=4"
+          },
+          {
+            "username": "onedaydayy",
+            "avatar": "https://avatars.githubusercontent.com/u/116624787?s=40&v=4"
+          },
+          {
+            "username": "lu791019",
+            "avatar": "https://avatars.githubusercontent.com/u/45140575?s=40&v=4"
+          },
+          {
+            "username": "Francescatai",
+            "avatar": "https://avatars.githubusercontent.com/u/106534583?s=40&v=4"
+          },
+          {
+            "username": "xavierforge",
+            "avatar": "https://avatars.githubusercontent.com/u/43287234?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "sveltejs",
+        "name": "svelte",
+        "full_name": "sveltejs/svelte",
+        "url": "https://github.com/sveltejs/svelte",
+        "og_image": "https://opengraph.githubassets.com/1/sveltejs/svelte",
+        "description": "web development for the rest of us",
+        "language": "JavaScript",
+        "total_stars": "90,341",
+        "total_forks": "5,469",
+        "stars_today_text": "57 stars today",
+        "stars_today": 57,
+        "built_by": [
+          {
+            "username": "Rich-Harris",
+            "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4"
+          },
+          {
+            "username": "dummdidumm",
+            "avatar": "https://avatars.githubusercontent.com/u/5968653?s=40&v=4"
+          },
+          {
+            "username": "Conduitry",
+            "avatar": "https://avatars.githubusercontent.com/u/16696352?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "trueadm",
+            "avatar": "https://avatars.githubusercontent.com/u/1519870?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "citrolabs",
+        "name": "ego-lite",
+        "full_name": "citrolabs/ego-lite",
+        "url": "https://github.com/citrolabs/ego-lite",
+        "og_image": "https://opengraph.githubassets.com/1/citrolabs/ego-lite",
+        "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+        "language": "JavaScript",
+        "total_stars": "29,388",
+        "total_forks": "1,669",
+        "stars_today_text": "222 stars today",
+        "stars_today": 222,
+        "built_by": [
+          {
+            "username": "joway",
+            "avatar": "https://avatars.githubusercontent.com/u/8353464?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "section9-lab",
+            "avatar": "https://avatars.githubusercontent.com/u/22140958?s=40&v=4"
+          },
+          {
+            "username": "aute",
+            "avatar": "https://avatars.githubusercontent.com/u/17873165?s=40&v=4"
+          },
+          {
+            "username": "WUXM5",
+            "avatar": "https://avatars.githubusercontent.com/u/77671587?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "mrdoob",
+        "name": "three.js",
+        "full_name": "mrdoob/three.js",
+        "url": "https://github.com/mrdoob/three.js",
+        "og_image": "https://opengraph.githubassets.com/1/mrdoob/three.js",
+        "description": "JavaScript 3D Library.",
+        "language": "JavaScript",
+        "total_stars": "122,166",
+        "total_forks": "37,444",
+        "stars_today_text": "192 stars today",
+        "stars_today": 192,
+        "built_by": [
+          {
+            "username": "mrdoob",
+            "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4"
+          },
+          {
+            "username": "Mugen87",
+            "avatar": "https://avatars.githubusercontent.com/u/12612165?s=40&v=4"
+          },
+          {
+            "username": "sunag",
+            "avatar": "https://avatars.githubusercontent.com/u/502810?s=40&v=4"
+          },
+          {
+            "username": "alteredq",
+            "avatar": "https://avatars.githubusercontent.com/u/438022?s=40&v=4"
+          },
+          {
+            "username": "WestLangley",
+            "avatar": "https://avatars.githubusercontent.com/u/1000017?s=40&v=4"
+          }
+        ],
+        "topics": []
+      }
+    ],
+    "TypeScript": [
+      {
+        "owner": "openhackai",
+        "name": "OpenHack",
+        "full_name": "openhackai/OpenHack",
+        "url": "https://github.com/openhackai/OpenHack",
+        "og_image": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "total_stars": "5,190",
+        "total_forks": "801",
+        "stars_today_text": "1,089 stars today",
+        "stars_today": 1089,
+        "built_by": [
+          {
+            "username": "ananay",
+            "avatar": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4"
+          },
+          {
+            "username": "kartikk-k",
+            "avatar": "https://avatars.githubusercontent.com/u/88406357?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Security"
+        ]
+      },
+      {
+        "owner": "earendil-works",
+        "name": "pi",
+        "full_name": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "og_image": "https://opengraph.githubassets.com/1/earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "language": "TypeScript",
+        "total_stars": "128,656",
+        "total_forks": "16,730",
+        "stars_today_text": "321 stars today",
+        "stars_today": 321,
+        "built_by": [
+          {
+            "username": "badlogic",
+            "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4"
+          },
+          {
+            "username": "mitsuhiko",
+            "avatar": "https://avatars.githubusercontent.com/u/7396?s=40&v=4"
+          },
+          {
+            "username": "christianklotz",
+            "avatar": "https://avatars.githubusercontent.com/u/69443?s=40&v=4"
+          },
+          {
+            "username": "davidbrai",
+            "avatar": "https://avatars.githubusercontent.com/u/351026?s=40&v=4"
+          },
+          {
+            "username": "cristinaponcela",
+            "avatar": "https://avatars.githubusercontent.com/u/140309543?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "vitejs",
+        "name": "vite",
+        "full_name": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite",
+        "og_image": "https://opengraph.githubassets.com/1/vitejs/vite",
+        "description": "Next generation frontend tooling. It's fast!",
+        "language": "TypeScript",
+        "total_stars": "84,862",
+        "total_forks": "9,339",
+        "stars_today_text": "42 stars today",
+        "stars_today": 42,
+        "built_by": [
+          {
+            "username": "sapphi-red",
+            "avatar": "https://avatars.githubusercontent.com/u/49056869?s=40&v=4"
+          },
+          {
+            "username": "yyx990803",
+            "avatar": "https://avatars.githubusercontent.com/u/499550?s=40&v=4"
+          },
+          {
+            "username": "patak-cat",
+            "avatar": "https://avatars.githubusercontent.com/u/583075?s=40&v=4"
+          },
+          {
+            "username": "bluwy",
+            "avatar": "https://avatars.githubusercontent.com/u/34116392?s=40&v=4"
+          },
+          {
+            "username": "renovate",
+            "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "Leonxlnx",
+        "name": "cinetic",
+        "full_name": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "og_image": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "total_stars": "10,750",
+        "total_forks": "665",
+        "stars_today_text": "1,949 stars today",
+        "stars_today": 1949,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "Leonxlnx",
+            "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&v=4"
+          },
+          {
+            "username": "ThomasKirst",
+            "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&v=4"
+          },
+          {
+            "username": "mogheess",
+            "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "twobirdsfly",
+        "name": "Hentai-Park",
+        "full_name": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "og_image": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "total_stars": "24,548",
+        "total_forks": "2,388",
+        "stars_today_text": "1,015 stars today",
+        "stars_today": 1015,
+        "built_by": [
+          {
+            "username": "twobirdsfly",
+            "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&v=4"
+          },
+          {
+            "username": "GdUniverse",
+            "avatar": "https://avatars.githubusercontent.com/u/160712409?s=40&v=4"
+          },
+          {
+            "username": "remmylove",
+            "avatar": "https://avatars.githubusercontent.com/u/71435948?s=40&v=4"
+          },
+          {
+            "username": "Plastic-time",
+            "avatar": "https://avatars.githubusercontent.com/u/247457381?s=40&v=4"
+          },
+          {
+            "username": "sucipnoto5-bit",
+            "avatar": "https://avatars.githubusercontent.com/u/266496692?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "immich-app",
+        "name": "immich",
+        "full_name": "immich-app/immich",
+        "url": "https://github.com/immich-app/immich",
+        "og_image": "https://opengraph.githubassets.com/1/immich-app/immich",
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "total_stars": "123,654",
+        "total_forks": "8,047",
+        "stars_today_text": "210 stars today",
+        "stars_today": 210,
+        "built_by": [
+          {
+            "username": "alextran1502",
+            "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4"
+          },
+          {
+            "username": "jrasm91",
+            "avatar": "https://avatars.githubusercontent.com/u/4334196?s=40&v=4"
+          },
+          {
+            "username": "renovate",
+            "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+          },
+          {
+            "username": "danieldietzler",
+            "avatar": "https://avatars.githubusercontent.com/u/36593685?s=40&v=4"
+          },
+          {
+            "username": "mertalev",
+            "avatar": "https://avatars.githubusercontent.com/u/101130780?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video"
+        ]
+      },
+      {
+        "owner": "tianma-if",
+        "name": "edgeever",
+        "full_name": "tianma-if/edgeever",
+        "url": "https://github.com/tianma-if/edgeever",
+        "og_image": "https://opengraph.githubassets.com/1/tianma-if/edgeever",
+        "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+        "language": "TypeScript",
+        "total_stars": "4,613",
+        "total_forks": "2,454",
+        "stars_today_text": "33 stars today",
+        "stars_today": 33,
+        "built_by": [
+          {
+            "username": "tianma-if",
+            "avatar": "https://avatars.githubusercontent.com/u/5895871?s=40&v=4"
+          },
+          {
+            "username": "sivdead",
+            "avatar": "https://avatars.githubusercontent.com/u/27731043?s=40&v=4"
+          },
+          {
+            "username": "dkoryto",
+            "avatar": "https://avatars.githubusercontent.com/u/2572180?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "yulei666",
+            "avatar": "https://avatars.githubusercontent.com/u/7358439?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP"
+        ]
+      },
+      {
+        "owner": "elie222",
+        "name": "rakazo",
+        "full_name": "elie222/rakazo",
+        "url": "https://github.com/elie222/rakazo",
+        "og_image": "https://opengraph.githubassets.com/1/elie222/rakazo",
+        "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+        "language": "TypeScript",
+        "total_stars": "12,437",
+        "total_forks": "2,224",
+        "stars_today_text": "101 stars today",
+        "stars_today": 101,
+        "built_by": [
+          {
+            "username": "elie222",
+            "avatar": "https://avatars.githubusercontent.com/u/3090527?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          },
+          {
+            "username": "yxr-2025",
+            "avatar": "https://avatars.githubusercontent.com/u/226968270?s=40&v=4"
+          },
+          {
+            "username": "zicochaos",
+            "avatar": "https://avatars.githubusercontent.com/u/23367003?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "chatfire-AI",
+        "name": "huobao-drama",
+        "full_name": "chatfire-AI/huobao-drama",
+        "url": "https://github.com/chatfire-AI/huobao-drama",
+        "og_image": "https://opengraph.githubassets.com/1/chatfire-AI/huobao-drama",
+        "description": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
+        "language": "TypeScript",
+        "total_stars": "18,607",
+        "total_forks": "3,464",
+        "stars_today_text": "21 stars today",
+        "stars_today": 21,
+        "built_by": [
+          {
+            "username": "963408438",
+            "avatar": "https://avatars.githubusercontent.com/u/52463096?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "kongweigen",
+            "avatar": "https://avatars.githubusercontent.com/u/26167011?s=40&v=4"
+          },
+          {
+            "username": "854771076",
+            "avatar": "https://avatars.githubusercontent.com/u/77500606?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "vercel-labs",
+        "name": "skills",
+        "full_name": "vercel-labs/skills",
+        "url": "https://github.com/vercel-labs/skills",
+        "og_image": "https://opengraph.githubassets.com/1/vercel-labs/skills",
+        "description": "The open agent skills tool - npx skills",
+        "language": "TypeScript",
+        "total_stars": "44,739",
+        "total_forks": "4,054",
+        "stars_today_text": "142 stars today",
+        "stars_today": 142,
+        "built_by": [
+          {
+            "username": "quuu",
+            "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4"
+          },
+          {
+            "username": "antfu",
+            "avatar": "https://avatars.githubusercontent.com/u/11247099?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "antfubot",
+            "avatar": "https://avatars.githubusercontent.com/u/291667613?s=40&v=4"
+          },
+          {
+            "username": "wufei-png",
+            "avatar": "https://avatars.githubusercontent.com/u/63766429?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Agent-Skills",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "l0ng-ai",
+        "name": "openidea",
+        "full_name": "l0ng-ai/openidea",
+        "url": "https://github.com/l0ng-ai/openidea",
+        "og_image": "https://opengraph.githubassets.com/1/l0ng-ai/openidea",
+        "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+        "language": "TypeScript",
+        "total_stars": "16,467",
+        "total_forks": "1,638",
+        "stars_today_text": "228 stars today",
+        "stars_today": 228,
+        "built_by": [
+          {
+            "username": "l0ng-ai",
+            "avatar": "https://avatars.githubusercontent.com/u/24760907?s=40&v=4"
+          },
+          {
+            "username": "wildcatDownstairs",
+            "avatar": "https://avatars.githubusercontent.com/u/26499420?s=40&v=4"
+          },
+          {
+            "username": "dengliu",
+            "avatar": "https://avatars.githubusercontent.com/u/5108773?s=40&v=4"
+          },
+          {
+            "username": "audichuang",
+            "avatar": "https://avatars.githubusercontent.com/u/72485427?s=40&v=4"
+          },
+          {
+            "username": "arookieofc",
+            "avatar": "https://avatars.githubusercontent.com/u/47634756?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "sansan0",
+        "name": "TrendRadar",
+        "full_name": "sansan0/TrendRadar",
+        "url": "https://github.com/sansan0/TrendRadar",
+        "og_image": "https://opengraph.githubassets.com/1/sansan0/TrendRadar",
+        "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
+        "language": "TypeScript",
+        "total_stars": "64,676",
+        "total_forks": "25,007",
+        "stars_today_text": "63 stars today",
+        "stars_today": 63,
+        "built_by": [
+          {
+            "username": "actions-user",
+            "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4"
+          },
+          {
+            "username": "sansan0",
+            "avatar": "https://avatars.githubusercontent.com/u/77180927?s=40&v=4"
+          },
+          {
+            "username": "Ryan02I5",
+            "avatar": "https://avatars.githubusercontent.com/u/209603985?s=40&v=4"
+          },
+          {
+            "username": "Iams4kura",
+            "avatar": "https://avatars.githubusercontent.com/u/126048986?s=40&v=4"
+          },
+          {
+            "username": "wofeiwo",
+            "avatar": "https://avatars.githubusercontent.com/u/1016470?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP"
+        ]
+      },
+      {
+        "owner": "pascalorg",
+        "name": "editor",
+        "full_name": "pascalorg/editor",
+        "url": "https://github.com/pascalorg/editor",
+        "og_image": "https://opengraph.githubassets.com/1/pascalorg/editor",
+        "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+        "language": "TypeScript",
+        "total_stars": "26,756",
+        "total_forks": "3,350",
+        "stars_today_text": "95 stars today",
+        "stars_today": 95,
+        "built_by": [
+          {
+            "username": "wass08",
+            "avatar": "https://avatars.githubusercontent.com/u/6551176?s=40&v=4"
+          },
+          {
+            "username": "Aymericr",
+            "avatar": "https://avatars.githubusercontent.com/u/4444492?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "sudhir9297",
+            "avatar": "https://avatars.githubusercontent.com/u/19578447?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP",
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "THU-MAIC",
+        "name": "OpenMAIC",
+        "full_name": "THU-MAIC/OpenMAIC",
+        "url": "https://github.com/THU-MAIC/OpenMAIC",
+        "og_image": "https://opengraph.githubassets.com/1/THU-MAIC/OpenMAIC",
+        "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+        "language": "TypeScript",
+        "total_stars": "48,810",
+        "total_forks": "7,468",
+        "stars_today_text": "273 stars today",
+        "stars_today": 273,
+        "built_by": [
+          {
+            "username": "wyuc",
+            "avatar": "https://avatars.githubusercontent.com/u/18752201?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "cosarah",
+            "avatar": "https://avatars.githubusercontent.com/u/117187635?s=40&v=4"
+          },
+          {
+            "username": "LING-6150",
+            "avatar": "https://avatars.githubusercontent.com/u/181122961?s=40&v=4"
+          },
+          {
+            "username": "YizukiAme",
+            "avatar": "https://avatars.githubusercontent.com/u/104178195?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "anthropics",
+        "name": "claude-code",
+        "full_name": "anthropics/claude-code",
+        "url": "https://github.com/anthropics/claude-code",
+        "og_image": "https://opengraph.githubassets.com/1/anthropics/claude-code",
+        "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+        "language": "TypeScript",
+        "total_stars": "160,168",
+        "total_forks": "24,847",
+        "stars_today_text": "137 stars today",
+        "stars_today": 137,
+        "built_by": [
+          {
+            "username": "actions-user",
+            "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4"
+          },
+          {
+            "username": "poteat",
+            "avatar": "https://avatars.githubusercontent.com/u/7668446?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "bcherny",
+            "avatar": "https://avatars.githubusercontent.com/u/1761758?s=40&v=4"
+          },
+          {
+            "username": "ant-kurt",
+            "avatar": "https://avatars.githubusercontent.com/u/209710463?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "readest",
+        "name": "readest",
+        "full_name": "readest/readest",
+        "url": "https://github.com/readest/readest",
+        "og_image": "https://opengraph.githubassets.com/1/readest/readest",
+        "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+        "language": "TypeScript",
+        "total_stars": "27,645",
+        "total_forks": "2,089",
+        "stars_today_text": "49 stars today",
+        "stars_today": 49,
+        "built_by": [
+          {
+            "username": "chrox",
+            "avatar": "https://avatars.githubusercontent.com/u/751535?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "codex",
+            "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4"
+          },
+          {
+            "username": "WhiteHades",
+            "avatar": "https://avatars.githubusercontent.com/u/44260523?s=40&v=4"
+          },
+          {
+            "username": "kelvinalfaro",
+            "avatar": "https://avatars.githubusercontent.com/u/1563599?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "ag-ui-protocol",
+        "name": "ag-ui",
+        "full_name": "ag-ui-protocol/ag-ui",
+        "url": "https://github.com/ag-ui-protocol/ag-ui",
+        "og_image": "https://opengraph.githubassets.com/1/ag-ui-protocol/ag-ui",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "total_stars": "23,798",
+        "total_forks": "2,014",
+        "stars_today_text": "107 stars today",
+        "stars_today": 107,
+        "built_by": [
+          {
+            "username": "ranst91",
+            "avatar": "https://avatars.githubusercontent.com/u/11162004?s=40&v=4"
+          },
+          {
+            "username": "contextablemark",
+            "avatar": "https://avatars.githubusercontent.com/u/215433208?s=40&v=4"
+          },
+          {
+            "username": "mme",
+            "avatar": "https://avatars.githubusercontent.com/u/247775?s=40&v=4"
+          },
+          {
+            "username": "jpr5",
+            "avatar": "https://avatars.githubusercontent.com/u/86957?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "brijr",
+        "name": "gui",
+        "full_name": "brijr/gui",
+        "url": "https://github.com/brijr/gui",
+        "og_image": "https://opengraph.githubassets.com/1/brijr/gui",
+        "description": "Design real interfaces with your own AI agents",
+        "language": "TypeScript",
+        "total_stars": "808",
+        "total_forks": "99",
+        "stars_today_text": "59 stars today",
+        "stars_today": 59,
+        "built_by": [
+          {
+            "username": "brijr",
+            "avatar": "https://avatars.githubusercontent.com/u/57158102?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "nothingrotf",
+            "avatar": "https://avatars.githubusercontent.com/u/88447760?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          },
+          {
+            "username": "largeant",
+            "avatar": "https://avatars.githubusercontent.com/u/6763745?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "colbymchenry",
+        "name": "codegraph",
+        "full_name": "colbymchenry/codegraph",
+        "url": "https://github.com/colbymchenry/codegraph",
+        "og_image": "https://opengraph.githubassets.com/1/colbymchenry/codegraph",
+        "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+        "language": "TypeScript",
+        "total_stars": "80,914",
+        "total_forks": "5,397",
+        "stars_today_text": "189 stars today",
+        "stars_today": 189,
+        "built_by": [
+          {
+            "username": "colbymchenry",
+            "avatar": "https://avatars.githubusercontent.com/u/18431132?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "maxmilian",
+            "avatar": "https://avatars.githubusercontent.com/u/3001335?s=40&v=4"
+          },
+          {
+            "username": "inth3shadows",
+            "avatar": "https://avatars.githubusercontent.com/u/173382603?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents",
+          "Web3"
+        ]
+      },
+      {
+        "owner": "can1357",
+        "name": "oh-my-pi",
+        "full_name": "can1357/oh-my-pi",
+        "url": "https://github.com/can1357/oh-my-pi",
+        "og_image": "https://opengraph.githubassets.com/1/can1357/oh-my-pi",
+        "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+        "language": "TypeScript",
+        "total_stars": "41,833",
+        "total_forks": "5,012",
+        "stars_today_text": "137 stars today",
+        "stars_today": 137,
+        "built_by": [
+          {
+            "username": "can1357",
+            "avatar": "https://avatars.githubusercontent.com/u/11807264?s=40&v=4"
+          },
+          {
+            "username": "H4vC",
+            "avatar": "https://avatars.githubusercontent.com/u/10531428?s=40&v=4"
+          },
+          {
+            "username": "roboomp",
+            "avatar": "https://avatars.githubusercontent.com/u/284758152?s=40&v=4"
+          },
+          {
+            "username": "badlogic",
+            "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4"
+          },
+          {
+            "username": "will-bogusz",
+            "avatar": "https://avatars.githubusercontent.com/u/24197106?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "stablyai",
+        "name": "orca",
+        "full_name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "og_image": "https://opengraph.githubassets.com/1/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "total_stars": "205,798",
+        "total_forks": "13,358",
+        "stars_today_text": "2,960 stars today",
+        "stars_today": 2960,
+        "built_by": [
+          {
+            "username": "nwparker",
+            "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4"
+          },
+          {
+            "username": "brennanb2025",
+            "avatar": "https://avatars.githubusercontent.com/u/79079362?s=40&v=4"
+          },
+          {
+            "username": "AmethystLiang",
+            "avatar": "https://avatars.githubusercontent.com/u/6427696?s=40&v=4"
+          },
+          {
+            "username": "Jinwoo-H",
+            "avatar": "https://avatars.githubusercontent.com/u/73622457?s=40&v=4"
+          },
+          {
+            "username": "OrcaWin",
+            "avatar": "https://avatars.githubusercontent.com/u/293788423?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      }
+    ],
+    "Go": [
+      {
+        "owner": "alibaba",
+        "name": "open-code-review",
+        "full_name": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "og_image": "https://opengraph.githubassets.com/1/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "total_stars": "60,109",
+        "total_forks": "4,658",
+        "stars_today_text": "63 stars today",
+        "stars_today": 63,
+        "built_by": [
+          {
+            "username": "lizhengfeng101",
+            "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4"
+          },
+          {
+            "username": "wu21-web",
+            "avatar": "https://avatars.githubusercontent.com/u/149216116?s=40&v=4"
+          },
+          {
+            "username": "chethanuk",
+            "avatar": "https://avatars.githubusercontent.com/u/16241795?s=40&v=4"
+          },
+          {
+            "username": "Qiyuanqiii",
+            "avatar": "https://avatars.githubusercontent.com/u/267806965?s=40&v=4"
+          },
+          {
+            "username": "stay-foolish-forever",
+            "avatar": "https://avatars.githubusercontent.com/u/61303077?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "CarterPerez-dev",
+        "name": "Cybersecurity-Projects",
+        "full_name": "CarterPerez-dev/Cybersecurity-Projects",
+        "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+        "og_image": "https://opengraph.githubassets.com/1/CarterPerez-dev/Cybersecurity-Projects",
+        "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+        "language": "Go",
+        "total_stars": "10,236",
+        "total_forks": "1,504",
+        "stars_today_text": "48 stars today",
+        "stars_today": 48,
+        "built_by": [
+          {
+            "username": "CarterPerez-dev",
+            "avatar": "https://avatars.githubusercontent.com/u/188120068?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          },
+          {
+            "username": "deniskhud",
+            "avatar": "https://avatars.githubusercontent.com/u/179751626?s=40&v=4"
+          },
+          {
+            "username": "qodo-code-review",
+            "avatar": "https://avatars.githubusercontent.com/in/484649?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI",
+          "Security"
+        ]
+      },
+      {
+        "owner": "HuskerMinion",
+        "name": "techo5",
+        "full_name": "HuskerMinion/techo5",
+        "url": "https://github.com/HuskerMinion/techo5",
+        "og_image": "https://opengraph.githubassets.com/1/HuskerMinion/techo5",
+        "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+        "language": "Go",
+        "total_stars": "1,911",
+        "total_forks": "234",
+        "stars_today_text": "290 stars today",
+        "stars_today": 290,
+        "built_by": [
+          {
+            "username": "HuskerMinion",
+            "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&v=4"
+          },
+          {
+            "username": "nuno407",
+            "avatar": "https://avatars.githubusercontent.com/u/11352538?s=40&v=4"
+          },
+          {
+            "username": "Uthrom",
+            "avatar": "https://avatars.githubusercontent.com/u/54080913?s=40&v=4"
+          },
+          {
+            "username": "tioan",
+            "avatar": "https://avatars.githubusercontent.com/u/259990?s=40&v=4"
+          },
+          {
+            "username": "miraassist",
+            "avatar": "https://avatars.githubusercontent.com/u/343333049?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "BaaRai",
+        "name": "ARTEX",
+        "full_name": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "og_image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "total_stars": "50,072",
+        "total_forks": "18,064",
+        "stars_today_text": "1,076 stars today",
+        "stars_today": 1076,
+        "built_by": [
+          {
+            "username": "BaaRai",
+            "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4"
+          },
+          {
+            "username": "Autumn-27",
+            "avatar": "https://avatars.githubusercontent.com/u/53844290?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "Coff0xc",
+            "avatar": "https://avatars.githubusercontent.com/u/184964491?s=40&v=4"
+          },
+          {
+            "username": "renaesop",
+            "avatar": "https://avatars.githubusercontent.com/u/5894477?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Security"
+        ]
+      },
+      {
+        "owner": "Tencent",
+        "name": "WeKnora",
+        "full_name": "Tencent/WeKnora",
+        "url": "https://github.com/Tencent/WeKnora",
+        "og_image": "https://opengraph.githubassets.com/1/Tencent/WeKnora",
+        "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+        "language": "Go",
+        "total_stars": "39,873",
+        "total_forks": "5,731",
+        "stars_today_text": "61 stars today",
+        "stars_today": 61,
+        "built_by": [
+          {
+            "username": "lyingbug",
+            "avatar": "https://avatars.githubusercontent.com/u/11257935?s=40&v=4"
+          },
+          {
+            "username": "NianJiuZst",
+            "avatar": "https://avatars.githubusercontent.com/u/180004567?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "voidkey",
+            "avatar": "https://avatars.githubusercontent.com/u/67856742?s=40&v=4"
+          },
+          {
+            "username": "begoniezhao",
+            "avatar": "https://avatars.githubusercontent.com/u/216642699?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "QuantumNous",
+        "name": "new-api",
+        "full_name": "QuantumNous/new-api",
+        "url": "https://github.com/QuantumNous/new-api",
+        "og_image": "https://opengraph.githubassets.com/1/QuantumNous/new-api",
+        "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+        "language": "Go",
+        "total_stars": "54,042",
+        "total_forks": "13,247",
+        "stars_today_text": "92 stars today",
+        "stars_today": 92,
+        "built_by": [
+          {
+            "username": "Calcium-Ion",
+            "avatar": "https://avatars.githubusercontent.com/u/61247483?s=40&v=4"
+          },
+          {
+            "username": "seefs001",
+            "avatar": "https://avatars.githubusercontent.com/u/40468931?s=40&v=4"
+          },
+          {
+            "username": "t0ng7u",
+            "avatar": "https://avatars.githubusercontent.com/u/133845290?s=40&v=4"
+          },
+          {
+            "username": "songquanpeng",
+            "avatar": "https://avatars.githubusercontent.com/u/39998050?s=40&v=4"
+          },
+          {
+            "username": "feitianbubu",
+            "avatar": "https://avatars.githubusercontent.com/u/6916415?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "Christ9038",
+        "name": "Ydisks-Xianyu-Helper",
+        "full_name": "Christ9038/Ydisks-Xianyu-Helper",
+        "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+        "og_image": "https://opengraph.githubassets.com/1/Christ9038/Ydisks-Xianyu-Helper",
+        "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+        "language": "Go",
+        "total_stars": "2,972",
+        "total_forks": "758",
+        "stars_today_text": "59 stars today",
+        "stars_today": 59,
+        "built_by": [
+          {
+            "username": "Christ9038",
+            "avatar": "https://avatars.githubusercontent.com/u/3616298?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "tianhuanyun",
+            "avatar": "https://avatars.githubusercontent.com/u/36239496?s=40&v=4"
+          },
+          {
+            "username": "v2camp",
+            "avatar": "https://avatars.githubusercontent.com/u/240128?s=40&v=4"
+          },
+          {
+            "username": "Liu8Can",
+            "avatar": "https://avatars.githubusercontent.com/u/102885173?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "aoci-spec",
+        "name": "aoci-code",
+        "full_name": "aoci-spec/aoci-code",
+        "url": "https://github.com/aoci-spec/aoci-code",
+        "og_image": "https://opengraph.githubassets.com/1/aoci-spec/aoci-code",
+        "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
+        "language": "Go",
+        "total_stars": "3,401",
+        "total_forks": "303",
+        "stars_today_text": "15 stars today",
+        "stars_today": 15,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "alkor2000",
+            "avatar": "https://avatars.githubusercontent.com/u/131229172?s=40&v=4"
+          },
+          {
+            "username": "dayebishouji",
+            "avatar": "https://avatars.githubusercontent.com/u/191356545?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP",
+          "Coding-Agents",
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "router-for-me",
+        "name": "CLIProxyAPI",
+        "full_name": "router-for-me/CLIProxyAPI",
+        "url": "https://github.com/router-for-me/CLIProxyAPI",
+        "og_image": "https://opengraph.githubassets.com/1/router-for-me/CLIProxyAPI",
+        "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+        "language": "Go",
+        "total_stars": "61,163",
+        "total_forks": "9,367",
+        "stars_today_text": "63 stars today",
+        "stars_today": 63,
+        "built_by": [
+          {
+            "username": "luispater",
+            "avatar": "https://avatars.githubusercontent.com/u/4966831?s=40&v=4"
+          },
+          {
+            "username": "hkfires",
+            "avatar": "https://avatars.githubusercontent.com/u/10558748?s=40&v=4"
+          },
+          {
+            "username": "sususu98",
+            "avatar": "https://avatars.githubusercontent.com/u/33882693?s=40&v=4"
+          },
+          {
+            "username": "LTbinglingfeng",
+            "avatar": "https://avatars.githubusercontent.com/u/69194597?s=40&v=4"
+          },
+          {
+            "username": "GavinKung",
+            "avatar": "https://avatars.githubusercontent.com/u/15817158?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "semaphoreui",
+        "name": "semaphore",
+        "full_name": "semaphoreui/semaphore",
+        "url": "https://github.com/semaphoreui/semaphore",
+        "og_image": "https://opengraph.githubassets.com/1/semaphoreui/semaphore",
+        "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+        "language": "Go",
+        "total_stars": "14,610",
+        "total_forks": "1,371",
+        "stars_today_text": "14 stars today",
+        "stars_today": 14,
+        "built_by": [
+          {
+            "username": "fiftin",
+            "avatar": "https://avatars.githubusercontent.com/u/914224?s=40&v=4"
+          },
+          {
+            "username": "souryogurt",
+            "avatar": "https://avatars.githubusercontent.com/u/1236218?s=40&v=4"
+          },
+          {
+            "username": "matejkramny",
+            "avatar": "https://avatars.githubusercontent.com/u/797608?s=40&v=4"
+          },
+          {
+            "username": "renovate",
+            "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+          },
+          {
+            "username": "TurkovBogdan",
+            "avatar": "https://avatars.githubusercontent.com/u/26658566?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "juanfont",
+        "name": "headscale",
+        "full_name": "juanfont/headscale",
+        "url": "https://github.com/juanfont/headscale",
+        "og_image": "https://opengraph.githubassets.com/1/juanfont/headscale",
+        "description": "An open source, self-hosted implementation of the Tailscale control server",
+        "language": "Go",
+        "total_stars": "47,229",
+        "total_forks": "2,704",
+        "stars_today_text": "52 stars today",
+        "stars_today": 52,
+        "built_by": [
+          {
+            "username": "kradalby",
+            "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&v=4"
+          },
+          {
+            "username": "juanfont",
+            "avatar": "https://avatars.githubusercontent.com/u/181059?s=40&v=4"
+          },
+          {
+            "username": "nblock",
+            "avatar": "https://avatars.githubusercontent.com/u/131119?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "armanlife",
+        "name": "arman-vpn-client",
+        "full_name": "armanlife/arman-vpn-client",
+        "url": "https://github.com/armanlife/arman-vpn-client",
+        "og_image": "https://opengraph.githubassets.com/1/armanlife/arman-vpn-client",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "total_stars": "1,711",
+        "total_forks": "141",
+        "stars_today_text": "76 stars today",
+        "stars_today": 76,
+        "built_by": [
+          {
+            "username": "armanlife",
+            "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&v=4"
+          },
+          {
+            "username": "EVOL-ution",
+            "avatar": "https://avatars.githubusercontent.com/u/81646149?s=40&v=4"
+          },
+          {
+            "username": "hosni",
+            "avatar": "https://avatars.githubusercontent.com/u/47793698?s=40&v=4"
+          },
+          {
+            "username": "mehdichamani",
+            "avatar": "https://avatars.githubusercontent.com/u/213623030?s=40&v=4"
+          },
+          {
+            "username": "EbiDevSharp",
+            "avatar": "https://avatars.githubusercontent.com/u/230074674?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "dagucloud",
+        "name": "dagu",
+        "full_name": "dagucloud/dagu",
+        "url": "https://github.com/dagucloud/dagu",
+        "og_image": "https://opengraph.githubassets.com/1/dagucloud/dagu",
+        "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+        "language": "Go",
+        "total_stars": "4,904",
+        "total_forks": "497",
+        "stars_today_text": "10 stars today",
+        "stars_today": 10,
+        "built_by": [
+          {
+            "username": "yohamta0",
+            "avatar": "https://avatars.githubusercontent.com/u/1475839?s=40&v=4"
+          },
+          {
+            "username": "SCcagg5",
+            "avatar": "https://avatars.githubusercontent.com/u/19782751?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "751836594",
+            "avatar": "https://avatars.githubusercontent.com/u/15062343?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "crowdsecurity",
+        "name": "crowdsec",
+        "full_name": "crowdsecurity/crowdsec",
+        "url": "https://github.com/crowdsecurity/crowdsec",
+        "og_image": "https://opengraph.githubassets.com/1/crowdsecurity/crowdsec",
+        "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+        "language": "Go",
+        "total_stars": "16,270",
+        "total_forks": "819",
+        "stars_today_text": "24 stars today",
+        "stars_today": 24,
+        "built_by": [
+          {
+            "username": "mmetc",
+            "avatar": "https://avatars.githubusercontent.com/u/92726601?s=40&v=4"
+          },
+          {
+            "username": "buixor",
+            "avatar": "https://avatars.githubusercontent.com/u/990714?s=40&v=4"
+          },
+          {
+            "username": "blotus",
+            "avatar": "https://avatars.githubusercontent.com/u/835060?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          },
+          {
+            "username": "AlteredCoder",
+            "avatar": "https://avatars.githubusercontent.com/u/64792091?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "Wei-Shaw",
+        "name": "sub2api",
+        "full_name": "Wei-Shaw/sub2api",
+        "url": "https://github.com/Wei-Shaw/sub2api",
+        "og_image": "https://opengraph.githubassets.com/1/Wei-Shaw/sub2api",
+        "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+        "language": "Go",
+        "total_stars": "47,980",
+        "total_forks": "10,472",
+        "stars_today_text": "96 stars today",
+        "stars_today": 96,
+        "built_by": [
+          {
+            "username": "Wei-Shaw",
+            "avatar": "https://avatars.githubusercontent.com/u/26101719?s=40&v=4"
+          },
+          {
+            "username": "IanShaw027",
+            "avatar": "https://avatars.githubusercontent.com/u/131567472?s=40&v=4"
+          },
+          {
+            "username": "touwaeriol",
+            "avatar": "https://avatars.githubusercontent.com/u/52620633?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "wucm667",
+            "avatar": "https://avatars.githubusercontent.com/u/109257021?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "avelino",
+        "name": "awesome-go",
+        "full_name": "avelino/awesome-go",
+        "url": "https://github.com/avelino/awesome-go",
+        "og_image": "https://opengraph.githubassets.com/1/avelino/awesome-go",
+        "description": "A curated list of awesome Go frameworks, libraries and software",
+        "language": "Go",
+        "total_stars": "201,247",
+        "total_forks": "13,898",
+        "stars_today_text": "237 stars today",
+        "stars_today": 237,
+        "built_by": [
+          {
+            "username": "avelino",
+            "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4"
+          },
+          {
+            "username": "mholt",
+            "avatar": "https://avatars.githubusercontent.com/u/1128849?s=40&v=4"
+          },
+          {
+            "username": "kirillDanshin",
+            "avatar": "https://avatars.githubusercontent.com/u/9026581?s=40&v=4"
+          },
+          {
+            "username": "dmitshur",
+            "avatar": "https://avatars.githubusercontent.com/u/1924134?s=40&v=4"
+          },
+          {
+            "username": "kazhuravlev",
+            "avatar": "https://avatars.githubusercontent.com/u/7666955?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "bitxeno",
+        "name": "atvloadly",
+        "full_name": "bitxeno/atvloadly",
+        "url": "https://github.com/bitxeno/atvloadly",
+        "og_image": "https://opengraph.githubassets.com/1/bitxeno/atvloadly",
+        "description": "Easily sideload the IPA to AppleTV",
+        "language": "Go",
+        "total_stars": "1,950",
+        "total_forks": "126",
+        "stars_today_text": "8 stars today",
+        "stars_today": 8,
+        "built_by": [
+          {
+            "username": "bitxeno",
+            "avatar": "https://avatars.githubusercontent.com/u/137328844?s=40&v=4"
+          },
+          {
+            "username": "YellowNest",
+            "avatar": "https://avatars.githubusercontent.com/u/59575587?s=40&v=4"
+          },
+          {
+            "username": "MrAlexJRoberts",
+            "avatar": "https://avatars.githubusercontent.com/u/131760987?s=40&v=4"
+          },
+          {
+            "username": "dnicolson",
+            "avatar": "https://avatars.githubusercontent.com/u/2276355?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": []
+      }
+    ],
+    "Rust": [
+      {
+        "owner": "1jehuang",
+        "name": "jcode",
+        "full_name": "1jehuang/jcode",
+        "url": "https://github.com/1jehuang/jcode",
+        "og_image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "total_stars": "23,801",
+        "total_forks": "2,782",
+        "stars_today_text": "338 stars today",
+        "stars_today": 338,
+        "built_by": [
+          {
+            "username": "1jehuang",
+            "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "SiavZ",
+            "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4"
+          },
+          {
+            "username": "gdamprint-cmyk",
+            "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "fastrepl",
+        "name": "anarlog",
+        "full_name": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "og_image": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "total_stars": "13,399",
+        "total_forks": "1,013",
+        "stars_today_text": "802 stars today",
+        "stars_today": 802,
+        "built_by": [
+          {
+            "username": "yujonglee",
+            "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4"
+          },
+          {
+            "username": "ComputelessComputer",
+            "avatar": "https://avatars.githubusercontent.com/u/63365510?s=40&v=4"
+          },
+          {
+            "username": "devin-ai-integration",
+            "avatar": "https://avatars.githubusercontent.com/in/811515?s=40&v=4"
+          },
+          {
+            "username": "duckduckhero",
+            "avatar": "https://avatars.githubusercontent.com/u/16167972?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "ruvnet",
+        "name": "RuView",
+        "full_name": "ruvnet/RuView",
+        "url": "https://github.com/ruvnet/RuView",
+        "og_image": "https://opengraph.githubassets.com/1/ruvnet/RuView",
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "language": "Rust",
+        "total_stars": "109,832",
+        "total_forks": "14,159",
+        "stars_today_text": "1,367 stars today",
+        "stars_today": 1367,
+        "built_by": [
+          {
+            "username": "ruvnet",
+            "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "proffesor-for-testing",
+            "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&v=4"
+          },
+          {
+            "username": "aepod",
+            "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&v=4"
+          },
+          {
+            "username": "dependabot",
+            "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "AI-Video"
+        ]
+      },
+      {
+        "owner": "dani-garcia",
+        "name": "vaultwarden",
+        "full_name": "dani-garcia/vaultwarden",
+        "url": "https://github.com/dani-garcia/vaultwarden",
+        "og_image": "https://opengraph.githubassets.com/1/dani-garcia/vaultwarden",
+        "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+        "language": "Rust",
+        "total_stars": "73,130",
+        "total_forks": "3,679",
+        "stars_today_text": "91 stars today",
+        "stars_today": 91,
+        "built_by": [
+          {
+            "username": "dani-garcia",
+            "avatar": "https://avatars.githubusercontent.com/u/725423?s=40&v=4"
+          },
+          {
+            "username": "BlackDex",
+            "avatar": "https://avatars.githubusercontent.com/u/610450?s=40&v=4"
+          },
+          {
+            "username": "jjlin",
+            "avatar": "https://avatars.githubusercontent.com/u/203380?s=40&v=4"
+          },
+          {
+            "username": "mprasil",
+            "avatar": "https://avatars.githubusercontent.com/u/8255364?s=40&v=4"
+          },
+          {
+            "username": "stefan0xC",
+            "avatar": "https://avatars.githubusercontent.com/u/509385?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "ZSeven-W",
+        "name": "op-studio",
+        "full_name": "ZSeven-W/op-studio",
+        "url": "https://github.com/ZSeven-W/op-studio",
+        "og_image": "https://opengraph.githubassets.com/1/ZSeven-W/op-studio",
+        "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+        "language": "Rust",
+        "total_stars": "7,880",
+        "total_forks": "681",
+        "stars_today_text": "57 stars today",
+        "stars_today": 57,
+        "built_by": [
+          {
+            "username": "Kayshen-X",
+            "avatar": "https://avatars.githubusercontent.com/u/30104542?s=40&v=4"
+          },
+          {
+            "username": "finiking",
+            "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&v=4"
+          },
+          {
+            "username": "ArvinChen9539",
+            "avatar": "https://avatars.githubusercontent.com/u/20532645?s=40&v=4"
+          },
+          {
+            "username": "leinaldo",
+            "avatar": "https://avatars.githubusercontent.com/u/60176594?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "MCP"
+        ]
+      },
+      {
+        "owner": "pbakaus",
+        "name": "impeccable",
+        "full_name": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "og_image": "https://opengraph.githubassets.com/1/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "total_stars": "129,847",
+        "total_forks": "7,942",
+        "stars_today_text": "468 stars today",
+        "stars_today": 468,
+        "built_by": [
+          {
+            "username": "pbakaus",
+            "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "abdulwahabone",
+            "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4"
+          },
+          {
+            "username": "github-actions",
+            "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "trycua",
+        "name": "cua",
+        "full_name": "trycua/cua",
+        "url": "https://github.com/trycua/cua",
+        "og_image": "https://opengraph.githubassets.com/1/trycua/cua",
+        "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+        "language": "Rust",
+        "total_stars": "36,849",
+        "total_forks": "2,793",
+        "stars_today_text": "132 stars today",
+        "stars_today": 132,
+        "built_by": [
+          {
+            "username": "f-trycua",
+            "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "ddupont808",
+            "avatar": "https://avatars.githubusercontent.com/u/3820588?s=40&v=4"
+          },
+          {
+            "username": "cua-release-bot",
+            "avatar": "https://avatars.githubusercontent.com/u/191107687?s=40&v=4"
+          },
+          {
+            "username": "injaneity",
+            "avatar": "https://avatars.githubusercontent.com/u/44902825?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "Ray-lea",
+        "name": "Argus",
+        "full_name": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "og_image": "https://opengraph.githubassets.com/1/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "total_stars": "33,321",
+        "total_forks": "1,098",
+        "stars_today_text": "1,934 stars today",
+        "stars_today": 1934,
+        "built_by": [
+          {
+            "username": "Ray-lea",
+            "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "bronyaicu",
+            "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&v=4"
+          },
+          {
+            "username": "hayxe1",
+            "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&v=4"
+          },
+          {
+            "username": "digital-bombyx",
+            "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "ardia-browser",
+        "name": "ardia",
+        "full_name": "ardia-browser/ardia",
+        "url": "https://github.com/ardia-browser/ardia",
+        "og_image": "https://opengraph.githubassets.com/1/ardia-browser/ardia",
+        "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+        "language": "Rust",
+        "total_stars": "5,685",
+        "total_forks": "700",
+        "stars_today_text": "273 stars today",
+        "stars_today": 273,
+        "built_by": [
+          {
+            "username": "mantrakp04",
+            "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "shivamhwp",
+            "avatar": "https://avatars.githubusercontent.com/u/91240327?s=40&v=4"
+          },
+          {
+            "username": "araeyn",
+            "avatar": "https://avatars.githubusercontent.com/u/191039812?s=40&v=4"
+          },
+          {
+            "username": "narasaka",
+            "avatar": "https://avatars.githubusercontent.com/u/61931072?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Coding-Agents"
+        ]
+      },
+      {
+        "owner": "grapedjuice",
+        "name": "ytm-rs",
+        "full_name": "grapedjuice/ytm-rs",
+        "url": "https://github.com/grapedjuice/ytm-rs",
+        "og_image": "https://opengraph.githubassets.com/1/grapedjuice/ytm-rs",
+        "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+        "language": "Rust",
+        "total_stars": "6,121",
+        "total_forks": "541",
+        "stars_today_text": "321 stars today",
+        "stars_today": 321,
+        "built_by": [
+          {
+            "username": "grapedjuice",
+            "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4"
+          },
+          {
+            "username": "Sukooo",
+            "avatar": "https://avatars.githubusercontent.com/u/63070779?s=40&v=4"
+          },
+          {
+            "username": "Ninso112",
+            "avatar": "https://avatars.githubusercontent.com/u/88944321?s=40&v=4"
+          },
+          {
+            "username": "Pelotrio",
+            "avatar": "https://avatars.githubusercontent.com/u/45769595?s=40&v=4"
+          },
+          {
+            "username": "Twil3akine",
+            "avatar": "https://avatars.githubusercontent.com/u/156310846?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "DayuanJiang",
+        "name": "PecoFence",
+        "full_name": "DayuanJiang/PecoFence",
+        "url": "https://github.com/DayuanJiang/PecoFence",
+        "og_image": "https://opengraph.githubassets.com/1/DayuanJiang/PecoFence",
+        "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+        "language": "Rust",
+        "total_stars": "1,909",
+        "total_forks": "130",
+        "stars_today_text": "87 stars today",
+        "stars_today": 87,
+        "built_by": [
+          {
+            "username": "DayuanJiang",
+            "avatar": "https://avatars.githubusercontent.com/u/34411969?s=40&v=4"
+          },
+          {
+            "username": "snowyukitty",
+            "avatar": "https://avatars.githubusercontent.com/u/270071858?s=40&v=4"
+          },
+          {
+            "username": "xan2622",
+            "avatar": "https://avatars.githubusercontent.com/u/1732773?s=40&v=4"
+          },
+          {
+            "username": "LunaticGhoulPiano",
+            "avatar": "https://avatars.githubusercontent.com/u/38567204?s=40&v=4"
+          },
+          {
+            "username": "ASE-128",
+            "avatar": "https://avatars.githubusercontent.com/u/262544733?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "oven-sh",
+        "name": "bun",
+        "full_name": "oven-sh/bun",
+        "url": "https://github.com/oven-sh/bun",
+        "og_image": "https://opengraph.githubassets.com/1/oven-sh/bun",
+        "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+        "language": "Rust",
+        "total_stars": "97,590",
+        "total_forks": "5,290",
+        "stars_today_text": "64 stars today",
+        "stars_today": 64,
+        "built_by": [
+          {
+            "username": "Jarred-Sumner",
+            "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4"
+          },
+          {
+            "username": "robobun",
+            "avatar": "https://avatars.githubusercontent.com/u/117481402?s=40&v=4"
+          },
+          {
+            "username": "dylan-conway",
+            "avatar": "https://avatars.githubusercontent.com/u/35280289?s=40&v=4"
+          },
+          {
+            "username": "autofix-ci",
+            "avatar": "https://avatars.githubusercontent.com/in/243519?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          }
+        ],
+        "topics": [
+          "Local-AI"
+        ]
+      },
+      {
+        "owner": "shadijhade",
+        "name": "glint",
+        "full_name": "shadijhade/glint",
+        "url": "https://github.com/shadijhade/glint",
+        "og_image": "https://opengraph.githubassets.com/1/shadijhade/glint",
+        "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+        "language": "Rust",
+        "total_stars": "552",
+        "total_forks": "40",
+        "stars_today_text": "65 stars today",
+        "stars_today": 65,
+        "built_by": [
+          {
+            "username": "shadijhade",
+            "avatar": "https://avatars.githubusercontent.com/u/85060487?s=40&v=4"
+          },
+          {
+            "username": "HeliusHao",
+            "avatar": "https://avatars.githubusercontent.com/u/33107305?s=40&v=4"
+          },
+          {
+            "username": "uxandai",
+            "avatar": "https://avatars.githubusercontent.com/u/338572?s=40&v=4"
+          },
+          {
+            "username": "alkank",
+            "avatar": "https://avatars.githubusercontent.com/u/623198?s=40&v=4"
+          },
+          {
+            "username": "macxrus",
+            "avatar": "https://avatars.githubusercontent.com/u/123406858?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "wezterm",
+        "name": "wezterm",
+        "full_name": "wezterm/wezterm",
+        "url": "https://github.com/wezterm/wezterm",
+        "og_image": "https://opengraph.githubassets.com/1/wezterm/wezterm",
+        "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+        "language": "Rust",
+        "total_stars": "30,045",
+        "total_forks": "2,042",
+        "stars_today_text": "55 stars today",
+        "stars_today": 55,
+        "built_by": [
+          {
+            "username": "wez",
+            "avatar": "https://avatars.githubusercontent.com/u/117777?s=40&v=4"
+          },
+          {
+            "username": "bew",
+            "avatar": "https://avatars.githubusercontent.com/u/9730330?s=40&v=4"
+          },
+          {
+            "username": "tzx",
+            "avatar": "https://avatars.githubusercontent.com/u/34635512?s=40&v=4"
+          },
+          {
+            "username": "chipsenkbeil",
+            "avatar": "https://avatars.githubusercontent.com/u/2481802?s=40&v=4"
+          },
+          {
+            "username": "jsgf",
+            "avatar": "https://avatars.githubusercontent.com/u/147966?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "storytold",
+        "name": "effectcraft",
+        "full_name": "storytold/effectcraft",
+        "url": "https://github.com/storytold/effectcraft",
+        "og_image": "https://opengraph.githubassets.com/1/storytold/effectcraft",
+        "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+        "language": "Rust",
+        "total_stars": "10,105",
+        "total_forks": "4,898",
+        "stars_today_text": "44 stars today",
+        "stars_today": 44,
+        "built_by": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "arnav-hiwarkar",
+            "avatar": "https://avatars.githubusercontent.com/u/127113054?s=40&v=4"
+          },
+          {
+            "username": "echelon",
+            "avatar": "https://avatars.githubusercontent.com/u/39263?s=40&v=4"
+          },
+          {
+            "username": "vangel76",
+            "avatar": "https://avatars.githubusercontent.com/u/271991477?s=40&v=4"
+          },
+          {
+            "username": "bflatastic",
+            "avatar": "https://avatars.githubusercontent.com/u/46063141?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "NVIDIA",
+        "name": "hyperflare-inference",
+        "full_name": "NVIDIA/hyperflare-inference",
+        "url": "https://github.com/NVIDIA/hyperflare-inference",
+        "og_image": "https://opengraph.githubassets.com/1/NVIDIA/hyperflare-inference",
+        "description": "No description provided.",
+        "language": "Rust",
+        "total_stars": "1,079",
+        "total_forks": "212",
+        "stars_today_text": "16 stars today",
+        "stars_today": 16,
+        "built_by": [
+          {
+            "username": "lukealonso",
+            "avatar": "https://avatars.githubusercontent.com/u/232884?s=40&v=4"
+          },
+          {
+            "username": "yatesdr",
+            "avatar": "https://avatars.githubusercontent.com/u/6937857?s=40&v=4"
+          },
+          {
+            "username": "jcartu",
+            "avatar": "https://avatars.githubusercontent.com/u/130121025?s=40&v=4"
+          },
+          {
+            "username": "eugr",
+            "avatar": "https://avatars.githubusercontent.com/u/2192184?s=40&v=4"
+          },
+          {
+            "username": "voipmonitor",
+            "avatar": "https://avatars.githubusercontent.com/u/7045031?s=40&v=4"
+          }
+        ],
+        "topics": []
+      },
+      {
+        "owner": "fabio-rovai",
+        "name": "open-ontologies",
+        "full_name": "fabio-rovai/open-ontologies",
+        "url": "https://github.com/fabio-rovai/open-ontologies",
+        "og_image": "https://opengraph.githubassets.com/1/fabio-rovai/open-ontologies",
+        "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+        "language": "Rust",
+        "total_stars": "3,550",
+        "total_forks": "399",
+        "stars_today_text": "136 stars today",
+        "stars_today": 136,
+        "built_by": [
+          {
+            "username": "fabio-rovai",
+            "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4"
+          },
+          {
+            "username": "MatthewYe",
+            "avatar": "https://avatars.githubusercontent.com/u/237984?s=40&v=4"
+          }
+        ],
+        "topics": []
+      }
+    ]
+  }
+}
