@@ -48,20 +48,20 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 
 ## 🏆 Today's #1 Trending Breakout Project
 
-[![NVIDIA/NOCA](https://opengraph.githubassets.com/1/NVIDIA/NOCA)](https://github.com/NVIDIA/NOCA)
+[![stablyai/orca](https://opengraph.githubassets.com/1/stablyai/orca)](https://github.com/stablyai/orca)
 
-> 💡 **What is it?** [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-> 🚀 **Gained today:** **+2,957 stars** | **Total Stars:** ★ 11,430 | **Topics:** `#Coding-Agents`
+> 💡 **What is it?** [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+> 🚀 **Gained today:** **+3,015 stars** | **Total Stars:** ★ 210,446 | **Topics:** `#Coding-Agents`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
 
 ```bash
 # Clone this breakout repository directly:
-git clone https://github.com/NVIDIA/NOCA.git
+git clone https://github.com/stablyai/orca.git
 ```
-- **Repository URL:** [https://github.com/NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-- **Owner:** `@NVIDIA`
+- **Repository URL:** [https://github.com/stablyai/orca](https://github.com/stablyai/orca)
+- **Owner:** `@stablyai`
 </details>
 
 ---
@@ -72,11 +72,11 @@ git clone https://github.com/NVIDIA/NOCA.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | 🔥 **+2,957** | ★ 11,430 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
-| 2 | [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | `Rust` | - | 🔥 **+1,659** | ★ 35,063 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| 3 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | 🔥 **+1,249** | ★ 168,841 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 4 | [**google/GNM**](https://github.com/google/GNM) | `Python` | - | 🔥 **+1,035** | ★ 9,110 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| 5 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | 🔥 **+851** | ★ 8,939 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+3,015** | ★ 210,446 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 2 | [**RxinnotRstar/Rxinns-video-museum**](https://github.com/RxinnotRstar/Rxinns-video-museum) | `JavaScript` | `#AI-Video` | 🔥 **+1,735** | ★ 3,976 | 收录某些奇怪的视频。 |
+| 3 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | 🔥 **+1,654** | ★ 12,082 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| 4 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | 🔥 **+1,267** | ★ 169,706 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 5 | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | `TypeScript` | `#Coding-Agents` | 🔥 **+1,050** | ★ 110,733 | The best way to control Claude Code, Codex and more from any computer or phone |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/NVIDIA/NOCA.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | 🔥 **+2,957** | ★ 11,430 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
-| 2 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | 🔥 **+1,249** | ★ 168,841 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 3 | [**google/GNM**](https://github.com/google/GNM) | `Python` | `#AI` | 🔥 **+1,035** | ★ 9,110 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| 4 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | 🔥 **+851** | ★ 8,939 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| 5 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | `JavaScript` | `#Agent-Skills` | 🔥 **+685** | ★ 327,578 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
-| 6 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | `Rust` | `#AI-Video` | 🔥 **+649** | ★ 110,202 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
+| 1 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | 🔥 **+3,015** | ★ 210,446 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 2 | [**RxinnotRstar/Rxinns-video-museum**](https://github.com/RxinnotRstar/Rxinns-video-museum) | `JavaScript` | `#AI-Video` | 🔥 **+1,735** | ★ 3,976 | 收录某些奇怪的视频。 |
+| 3 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | 🔥 **+1,654** | ★ 12,082 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| 4 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | 🔥 **+1,267** | ★ 169,706 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 5 | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | `TypeScript` | `#Coding-Agents` | 🔥 **+1,050** | ★ 110,733 | The best way to control Claude Code, Codex and more from any computer or phone |
+| 6 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | 🔥 **+851** | ★ 9,719 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
 
 ---
 
@@ -101,91 +101,91 @@ git clone https://github.com/NVIDIA/NOCA.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**mlflow/mlflow**](https://github.com/mlflow/mlflow) | `Python` | `#Coding-Agents` | **+14** | ★ 29,737 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
-| 2 | [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | `Python` | - | **+34** | ★ 30,288 | Data validation using Python type hints |
-| 3 | [**apache/kafka**](https://github.com/apache/kafka) | `Java` | - | **+17** | ★ 34,496 | Apache Kafka - A distributed event streaming platform |
-| 4 | [**solidjs/solid**](https://github.com/solidjs/solid) | `TypeScript` | - | **+1** | ★ 37,237 | A declarative, efficient, and flexible JavaScript library for building user interfaces. |
-| 5 | [**sveltejs/svelte**](https://github.com/sveltejs/svelte) | `JavaScript` | - | **+24** | ★ 90,278 | web development for the rest of us |
-| 6 | [**golang/go**](https://github.com/golang/go) | `Go` | - | **+45** | ★ 138,445 | The Go programming language |
-| 7 | [**dmlc/xgboost**](https://github.com/dmlc/xgboost) | `C++` | - | **+5** | ★ 29,204 | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow |
-| 8 | [**vllm-project/vllm**](https://github.com/vllm-project/vllm) | `Python` | - | **+55** | ★ 99,463 | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| 1 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | **+1,267** | ★ 169,706 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 2 | [**google-gemini/demolab**](https://github.com/google-gemini/demolab) | `JavaScript` | `#Agent-Skills` | **+550** | ★ 9,237 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 3 | [**google/skills**](https://github.com/google/skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+265** | ★ 27,350 | Agent Skills for Google products and technologies |
+| 4 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | **+1,654** | ★ 12,082 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| 5 | [**earendil-works/pi**](https://github.com/earendil-works/pi) | `TypeScript` | `#Coding-Agents` | **+424** | ★ 129,326 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 6 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | **+3,015** | ★ 210,446 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 7 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | **+851** | ★ 9,719 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| 8 | [**f/prompts.chat**](https://github.com/f/prompts.chat) | `MDX` | - | **+146** | ★ 180,974 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
 
-> 📂 *Explore all 23 Overall Trending repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 18 Overall Trending repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**mlflow/mlflow**](https://github.com/mlflow/mlflow) | `Python` | `#Coding-Agents` | **+14** | ★ 29,737 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
-| 2 | [**pydantic/pydantic**](https://github.com/pydantic/pydantic) | `Python` | - | **+34** | ★ 30,288 | Data validation using Python type hints |
-| 3 | [**vllm-project/vllm**](https://github.com/vllm-project/vllm) | `Python` | - | **+55** | ★ 99,463 | A high-throughput and memory-efficient inference and serving engine for LLMs |
-| 4 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | **+1,249** | ★ 168,841 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 5 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | **+851** | ★ 8,939 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| 6 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | **+2,957** | ★ 11,430 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
-| 7 | [**huggingface/transformers**](https://github.com/huggingface/transformers) | `Python` | - | **+59** | ★ 170,183 | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. |
-| 8 | [**streamlit/streamlit**](https://github.com/streamlit/streamlit) | `Python` | `#Coding-Agents` | **+29** | ★ 46,945 | Streamlit — The agent-native framework for data apps and dashboards. |
+| 1 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | `#Agent-Skills` | **+1,267** | ★ 169,706 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 2 | [**google/skills**](https://github.com/google/skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+265** | ★ 27,350 | Agent Skills for Google products and technologies |
+| 3 | [**NVIDIA/NOCA**](https://github.com/NVIDIA/NOCA) | `Python` | `#Coding-Agents` | **+1,654** | ★ 12,082 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| 4 | [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | `Python` | `#Coding-Agents` | **+851** | ★ 9,719 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| 5 | [**hacksider/Deep-Live-Cam**](https://github.com/hacksider/Deep-Live-Cam) | `Python` | `#AI-Video` | **+447** | ★ 101,789 | real time face swap and one-click video deepfake with only a single image |
+| 6 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | `Python` | - | **+80** | ★ 65,741 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] |
+| 7 | [**anthropics/skills**](https://github.com/anthropics/skills) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+417** | ★ 211,747 | Public repository for Agent Skills |
+| 8 | [**Thysrael/Horizon**](https://github.com/Thysrael/Horizon) | `Python` | `#Local-AI` | **+360** | ★ 16,811 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达 |
 
-> 📂 *Explore all 23 Python repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 18 Python repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**sveltejs/svelte**](https://github.com/sveltejs/svelte) | `JavaScript` | - | **+24** | ★ 90,278 | web development for the rest of us |
-| 2 | [**eslint/eslint**](https://github.com/eslint/eslint) | `JavaScript` | - | **+4** | ★ 27,795 | Find and fix problems in your JavaScript code. |
-| 3 | [**mrdoob/three.js**](https://github.com/mrdoob/three.js) | `JavaScript` | - | **+150** | ★ 122,399 | JavaScript 3D Library. |
-| 4 | [**axios/axios**](https://github.com/axios/axios) | `JavaScript` | - | **+22** | ★ 109,526 | Promise based HTTP client for the browser and node.js |
-| 5 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+685** | ★ 327,578 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
-| 6 | [**wheresryan22/anatomy**](https://github.com/wheresryan22/anatomy) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | **+251** | ★ 32,920 | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
-| 7 | [**louislam/uptime-kuma**](https://github.com/louislam/uptime-kuma) | `JavaScript` | - | **+39** | ★ 95,882 | A fancy self-hosted monitoring tool |
-| 8 | [**vercel/next.js**](https://github.com/vercel/next.js) | `JavaScript` | - | **+36** | ★ 144,002 | The React Framework |
+| 1 | [**google-gemini/demolab**](https://github.com/google-gemini/demolab) | `JavaScript` | `#Agent-Skills` | **+550** | ★ 9,237 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 2 | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+494** | ★ 327,900 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
+| 3 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+202** | ★ 126,603 | Production-grade engineering skills for AI coding agents. |
+| 4 | [**twbs/bootstrap**](https://github.com/twbs/bootstrap) | `JavaScript` | - | **+148** | ★ 175,655 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. |
+| 5 | [**projectdiscovery/nuclei-templates**](https://github.com/projectdiscovery/nuclei-templates) | `JavaScript` | `#Local-AI` `#Security` | **+8** | ★ 13,608 | Community curated list of templates for the nuclei engine to find security vulnerabilities. |
+| 6 | [**RxinnotRstar/Rxinns-video-museum**](https://github.com/RxinnotRstar/Rxinns-video-museum) | `JavaScript` | `#AI-Video` | **+1,735** | ★ 3,976 | 收录某些奇怪的视频。 |
+| 7 | [**laoma528/awesome-zhuiju-free**](https://github.com/laoma528/awesome-zhuiju-free) | `JavaScript` | - | **+98** | ★ 19,258 | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。 |
+| 8 | [**open-gsd/gsd-core**](https://github.com/open-gsd/gsd-core) | `JavaScript` | `#Coding-Agents` | **+26** | ★ 12,563 | Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes. |
 
-> 📂 *Explore all 17 JavaScript repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 11 JavaScript repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ### 🔷 TypeScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**solidjs/solid**](https://github.com/solidjs/solid) | `TypeScript` | - | **+1** | ★ 37,237 | A declarative, efficient, and flexible JavaScript library for building user interfaces. |
-| 2 | [**n8n-io/n8n**](https://github.com/n8n-io/n8n) | `TypeScript` | - | **+139** | ★ 215,243 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
-| 3 | [**earendil-works/pi**](https://github.com/earendil-works/pi) | `TypeScript` | `#Coding-Agents` | **+526** | ★ 129,079 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 4 | [**appwrite/appwrite**](https://github.com/appwrite/appwrite) | `TypeScript` | `#Coding-Agents` | **+34** | ★ 59,289 | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more |
-| 5 | [**storybookjs/storybook**](https://github.com/storybookjs/storybook) | `TypeScript` | - | **+14** | ★ 92,082 | Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation |
-| 6 | [**outline/outline**](https://github.com/outline/outline) | `TypeScript` | - | **+15** | ★ 41,672 | The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible. |
-| 7 | [**jitsi/jitsi-meet**](https://github.com/jitsi/jitsi-meet) | `TypeScript` | `#AI-Video` | **+13** | ★ 30,496 | Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. |
-| 8 | [**nrwl/nx**](https://github.com/nrwl/nx) | `TypeScript` | `#Coding-Agents` | - | ★ 29,532 | The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time. |
+| 1 | [**earendil-works/pi**](https://github.com/earendil-works/pi) | `TypeScript` | `#Coding-Agents` | **+424** | ★ 129,326 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 2 | [**stablyai/orca**](https://github.com/stablyai/orca) | `TypeScript` | `#Coding-Agents` | **+3,015** | ★ 210,446 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 3 | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | `TypeScript` | `#Coding-Agents` | **+1,050** | ★ 110,733 | The best way to control Claude Code, Codex and more from any computer or phone |
+| 4 | [**anthropics/sandbox-runtime**](https://github.com/anthropics/sandbox-runtime) | `TypeScript` | `#Local-AI` | **+429** | ★ 8,287 | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. |
+| 5 | [**onlook-dev/onlook**](https://github.com/onlook-dev/onlook) | `TypeScript` | `#Coding-Agents` `#Local-AI` | **+85** | ★ 28,631 | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code. |
+| 6 | [**makecindy/cindy**](https://github.com/makecindy/cindy) | `TypeScript` | `#Coding-Agents` | **+66** | ★ 11,515 | Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。 |
+| 7 | [**l0ng-ai/openidea**](https://github.com/l0ng-ai/openidea) | `TypeScript` | - | **+310** | ★ 17,001 | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. |
+| 8 | [**anthropics/claude-code**](https://github.com/anthropics/claude-code) | `TypeScript` | `#Coding-Agents` | **+124** | ★ 160,325 | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
 
-> 📂 *Explore all 21 TypeScript repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 19 TypeScript repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**golang/go**](https://github.com/golang/go) | `Go` | - | **+45** | ★ 138,445 | The Go programming language |
-| 2 | [**gohugoio/hugo**](https://github.com/gohugoio/hugo) | `Go` | - | **+14** | ★ 90,965 | The world’s fastest framework for building websites. |
-| 3 | [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | `Go` | `#Coding-Agents` | **+414** | ★ 60,524 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| 4 | [**evanw/esbuild**](https://github.com/evanw/esbuild) | `Go` | - | **+4** | ★ 40,359 | An extremely fast bundler for the web |
-| 5 | [**jaegertracing/jaeger**](https://github.com/jaegertracing/jaeger) | `Go` | - | **+4** | ★ 23,582 | CNCF Jaeger, a Distributed Tracing Platform |
-| 6 | [**charmbracelet/bubbletea**](https://github.com/charmbracelet/bubbletea) | `Go` | - | **+16** | ★ 46,231 | A powerful little TUI framework 🏗 |
-| 7 | [**helm/helm**](https://github.com/helm/helm) | `Go` | - | **+2** | ★ 30,829 | The Kubernetes Package Manager |
-| 8 | [**goharbor/harbor**](https://github.com/goharbor/harbor) | `Go` | `#Local-AI` `#Security` | **+4** | ★ 30,274 | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. |
+| 1 | [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | `Go` | `#Coding-Agents` | **+440** | ★ 60,767 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
+| 2 | [**CarterPerez-dev/Cybersecurity-Projects**](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | `Go` | `#Local-AI` `#Security` | **+88** | ★ 10,375 | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇 |
+| 3 | [**multica-ai/multica**](https://github.com/multica-ai/multica) | `Go` | `#Coding-Agents` | **+152** | ★ 61,655 | The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable. |
+| 4 | [**QuantumNous/new-api**](https://github.com/QuantumNous/new-api) | `Go` | - | **+76** | ★ 54,158 | Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting. |
+| 5 | [**agent-substrate/substrate**](https://github.com/agent-substrate/substrate) | `Go` | `#Coding-Agents` | **+57** | ★ 9,309 | Agent Substrate: the core system |
+| 6 | [**strelov1/freehire**](https://github.com/strelov1/freehire) | `Go` | `#MCP` | **+32** | ★ 4,151 | Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. |
+| 7 | [**ethereum/go-ethereum**](https://github.com/ethereum/go-ethereum) | `Go` | - | **+8** | ★ 51,513 | Go implementation of the Ethereum protocol |
+| 8 | [**grpc-ecosystem/grpc-gateway**](https://github.com/grpc-ecosystem/grpc-gateway) | `Go` | `#Local-AI` | **+3** | ★ 20,026 | gRPC to JSON proxy generator following the gRPC HTTP spec |
 
-> 📂 *Explore all 25 Go repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 17 Go repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**ruvnet/RuView**](https://github.com/ruvnet/RuView) | `Rust` | `#AI-Video` | **+649** | ★ 110,202 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
-| 2 | [**ardia-browser/ardia**](https://github.com/ardia-browser/ardia) | `Rust` | `#Coding-Agents` | **+246** | ★ 5,848 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
-| 3 | [**tokio-rs/tokio**](https://github.com/tokio-rs/tokio) | `Rust` | - | **+36** | ★ 34,200 | A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... |
-| 4 | [**dani-garcia/vaultwarden**](https://github.com/dani-garcia/vaultwarden) | `Rust` | - | **+82** | ★ 73,198 | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs |
-| 5 | [**rust-lang/rust**](https://github.com/rust-lang/rust) | `Rust` | - | **+111** | ★ 121,957 | Empowering everyone to build reliable and efficient software. |
-| 6 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | **+640** | ★ 13,854 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| 7 | [**pnpm/pnpm**](https://github.com/pnpm/pnpm) | `Rust` | - | **+11** | ★ 37,348 | Fast, disk space efficient package manager |
-| 8 | [**1jehuang/jcode**](https://github.com/1jehuang/jcode) | `Rust` | `#Coding-Agents` | **+269** | ★ 23,979 | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| 1 | [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | `Rust` | `#Local-AI` | **+378** | ★ 14,061 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 2 | [**pydantic/monty**](https://github.com/pydantic/monty) | `Rust` | - | **+124** | ★ 9,812 | A secure Python sandbox, written in Rust, for code written by AI. |
+| 3 | [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | `Rust` | `#Coding-Agents` `#Web3` | **+167** | ★ 1,861 | A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch. |
+| 4 | [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | `Rust` | `#Coding-Agents` | **+456** | ★ 130,534 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| 5 | [**nautechsystems/nautilus_trader**](https://github.com/nautechsystems/nautilus_trader) | `Rust` | `#Autonomous-Finance` | **+68** | ★ 32,756 | Production-grade Rust-native trading engine with deterministic event-driven architecture |
+| 6 | [**opengeos/RustGIS**](https://github.com/opengeos/RustGIS) | `Rust` | - | **+81** | ★ 3,630 | A fast, free and open-source GIS in pure Rust. |
+| 7 | [**pola-rs/polars**](https://github.com/pola-rs/polars) | `Rust` | - | **+29** | ★ 40,888 | Extremely fast Query Engine for DataFrames, written in Rust |
+| 8 | [**storytold/effectcraft**](https://github.com/storytold/effectcraft) | `Rust` | - | **+29** | ★ 10,154 | EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust |
 
-> 📂 *Explore all 21 Rust repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
+> 📂 *Explore all 15 Rust repos in [`archives/2026-12/2026-12-24.md`](archives/2026-12/2026-12-24.md)*
 
 ---
 
