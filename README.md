@@ -51,7 +51,7 @@ claude mcp add gittrends -- npx -y gittrends-mcp
 [![cursor/plugins](https://opengraph.githubassets.com/1/cursor/plugins)](https://github.com/cursor/plugins)
 
 > 💡 **What is it?** [cursor/plugins](https://github.com/cursor/plugins) — Cursor plugin specification and official plugins
-> 🚀 **Gained today:** **+2,574 stars** | **Total Stars:** ★ 33,254 | **Topics:** `#Coding-Agents`
+> 🚀 **Gained today:** **+2,121 stars** | **Total Stars:** ★ 33,873 | **Topics:** `#Coding-Agents`
 
 <details>
 <summary><b>👉 Click here for Instant Quick Inspect (Clone command & details)</b></summary>
@@ -72,11 +72,11 @@ git clone https://github.com/cursor/plugins.git
 
 | Rank | Repository | Language | Trending Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,574** | ★ 33,254 | Cursor plugin specification and official plugins |
-| 2 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+2,326** | ★ 15,142 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+2,052** | ★ 32,454 | Autonomous Hacking Agent for Red Team |
-| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,689** | ★ 362,764 | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,678** | ★ 60,157 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,121** | ★ 33,873 | Cursor plugin specification and official plugins |
+| 2 | [**physicsdolphin/nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | `Rust` | `#Local-AI` | 🔥 **+1,777** | ★ 7,573 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
+| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+1,524** | ★ 33,052 | Autonomous Hacking Agent for Red Team |
+| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | 🔥 **+1,482** | ★ 363,472 | Skills for Real Engineers. Straight from my .agents directory. |
+| 5 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | 🔥 **+1,408** | ★ 518,253 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
 
 ---
 
@@ -86,12 +86,12 @@ git clone https://github.com/cursor/plugins.git
 
 | Rank | AI Repository | Language | Key Topic | Stars Today | Total Stars | What It Does |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,574** | ★ 33,254 | Cursor plugin specification and official plugins |
-| 2 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` | 🔥 **+2,326** | ★ 15,142 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+2,052** | ★ 32,454 | Autonomous Hacking Agent for Red Team |
-| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,689** | ★ 362,764 | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,678** | ★ 60,157 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 6 | [**shinyobjectz/raea**](https://github.com/shinyobjectz/raea) | `TypeScript` | `#AI-Video` | 🔥 **+1,489** | ★ 8,841 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
+| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | 🔥 **+2,121** | ★ 33,873 | Cursor plugin specification and official plugins |
+| 2 | [**physicsdolphin/nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | `Rust` | `#Local-AI` | 🔥 **+1,777** | ★ 7,573 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
+| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | 🔥 **+1,524** | ★ 33,052 | Autonomous Hacking Agent for Red Team |
+| 4 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` | 🔥 **+1,482** | ★ 363,472 | Skills for Real Engineers. Straight from my .agents directory. |
+| 5 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | 🔥 **+1,354** | ★ 60,867 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 6 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` | 🔥 **+1,251** | ★ 15,832 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
 ---
 
@@ -101,44 +101,44 @@ git clone https://github.com/cursor/plugins.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | **+2,574** | ★ 33,254 | Cursor plugin specification and official plugins |
-| 2 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+2,326** | ★ 15,142 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| 3 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,689** | ★ 362,764 | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | [**OpenBMB/VoxCPM**](https://github.com/OpenBMB/VoxCPM) | `Python` | `#Local-AI` `#Web3` | **+495** | ★ 46,929 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
-| 5 | [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | `Rust` | `#Coding-Agents` | **+1,065** | ★ 134,264 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| 6 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+2,052** | ★ 32,454 | Autonomous Hacking Agent for Red Team |
-| 7 | [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) | `Go` | `#Coding-Agents` `#Local-AI` | **+635** | ★ 97,358 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
-| 8 | [**thisnick/agent-wechat**](https://github.com/thisnick/agent-wechat) | `HTML` | `#Coding-Agents` | **+1,024** | ★ 5,814 | Paused. Updates: thisnick.me/updates |
+| 1 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+1,251** | ★ 15,832 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| 2 | [**mattpocock/skills**](https://github.com/mattpocock/skills) | `Shell` | `#Agent-Skills` `#Coding-Agents` | **+1,482** | ★ 363,472 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [**KeygraphHQ/shannon**](https://github.com/KeygraphHQ/shannon) | `TypeScript` | `#Local-AI` `#Security` | **+178** | ★ 55,922 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| 4 | [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) | `Python` | `#Coding-Agents` `#Local-AI` | **+971** | ★ 90,450 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| 5 | [**soxoj/maigret**](https://github.com/soxoj/maigret) | `Python` | - | **+134** | ★ 42,826 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 6 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) | `TypeScript` | `#Coding-Agents` | **+1,192** | ★ 227,233 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
+| 7 | [**shinyobjectz/raea**](https://github.com/shinyobjectz/raea) | `TypeScript` | `#AI-Video` | **+430** | ★ 9,368 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
+| 8 | [**hatchet-dev/hatchet**](https://github.com/hatchet-dev/hatchet) | `Go` | `#Coding-Agents` | **+22** | ★ 8,701 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
 
-> 📂 *Explore all 16 Overall Trending repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
+> 📂 *Explore all 11 Overall Trending repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
 ### 🐍 Python
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+2,326** | ★ 15,142 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| 2 | [**OpenBMB/VoxCPM**](https://github.com/OpenBMB/VoxCPM) | `Python` | `#Local-AI` `#Web3` | **+495** | ★ 46,929 | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
-| 3 | [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | `Python` | `#Coding-Agents` | **+2,052** | ★ 32,454 | Autonomous Hacking Agent for Red Team |
-| 4 | [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) | `Python` | `#Coding-Agents` `#Local-AI` | **+403** | ★ 90,010 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
-| 5 | [**yushui2022/Moltskin-Browser**](https://github.com/yushui2022/Moltskin-Browser) | `Python` | `#MCP` `#Coding-Agents` | **+520** | ★ 2,954 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
-| 6 | [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) | `Python` | `#Coding-Agents` | **+776** | ★ 278,385 | The agent that grows with you |
-| 7 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+329** | ★ 87,931 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. |
-| 8 | [**0x4m4/hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | `Python` | `#MCP` `#Coding-Agents` `#Local-AI` | **+201** | ★ 17,531 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
+| 1 | [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+1,251** | ★ 15,832 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| 2 | [**opendatalab/MinerU**](https://github.com/opendatalab/MinerU) | `Python` | `#Coding-Agents` `#Local-AI` | **+971** | ★ 90,450 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| 3 | [**soxoj/maigret**](https://github.com/soxoj/maigret) | `Python` | - | **+134** | ★ 42,827 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 4 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | `Python` | `#Agent-Skills` `#Coding-Agents` | **+403** | ★ 88,194 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. |
+| 5 | [**OpenBMB/MiniCPM-o**](https://github.com/OpenBMB/MiniCPM-o) | `Python` | - | **+208** | ★ 27,984 | See, listen, and speak while thinking and acting. |
+| 6 | [**MakazhanAlpamys/Soup**](https://github.com/MakazhanAlpamys/Soup) | `Python` | - | **+36** | ★ 11,494 | Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. |
+| 7 | [**yushui2022/Moltskin-Browser**](https://github.com/yushui2022/Moltskin-Browser) | `Python` | `#MCP` `#Coding-Agents` | **+586** | ★ 3,164 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
+| 8 | [**ZhuLinsen/daily_stock_analysis**](https://github.com/ZhuLinsen/daily_stock_analysis) | `Python` | - | **+243** | ★ 79,218 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. |
 
-> 📂 *Explore all 15 Python repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
+> 📂 *Explore all 17 Python repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
 ### ⚡ JavaScript
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+313** | ★ 70,133 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
-| 2 | [**HeyPuter/everything**](https://github.com/HeyPuter/everything) | `JavaScript` | - | **+1,644** | ★ 18,962 | We're rebuilding and open-sourcing the world’s software from scratch. |
-| 3 | [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+201** | ★ 127,628 | Production-grade engineering skills for AI coding agents. |
-| 4 | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `JavaScript` | `#Coding-Agents` | **+832** | ★ 222,846 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| 5 | [**rorygallagher2024/glasshouse**](https://github.com/rorygallagher2024/glasshouse) | `JavaScript` | - | **+79** | ★ 3,145 | Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV. |
-| 6 | [**poteto/hiring-without-whiteboards**](https://github.com/poteto/hiring-without-whiteboards) | `JavaScript` | - | **+120** | ★ 54,972 | ⭐️ Companies that don't have a broken hiring process |
-| 7 | [**jackwener/OpenCLI**](https://github.com/jackwener/OpenCLI) | `JavaScript` | `#MCP` `#Coding-Agents` `#Local-AI` | **+40** | ★ 33,987 | Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. |
-| 8 | [**DavidHDev/react-bits**](https://github.com/DavidHDev/react-bits) | `JavaScript` | `#Coding-Agents` | **+151** | ★ 55,619 | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. |
+| 1 | [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Security` | **+202** | ★ 91,529 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 2 | [**poteto/hiring-without-whiteboards**](https://github.com/poteto/hiring-without-whiteboards) | `JavaScript` | - | **+120** | ★ 55,028 | ⭐️ Companies that don't have a broken hiring process |
+| 3 | [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | `JavaScript` | `#Coding-Agents` | **+505** | ★ 103,790 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 |
+| 4 | [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` | **+717** | ★ 70,362 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
+| 5 | [**HeyPuter/everything**](https://github.com/HeyPuter/everything) | `JavaScript` | - | **+515** | ★ 19,222 | We're rebuilding and open-sourcing the world’s software from scratch. |
+| 6 | [**decolua/9router**](https://github.com/decolua/9router) | `JavaScript` | `#Coding-Agents` `#Web3` | **+37** | ★ 33,822 | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. |
+| 7 | [**schlagmichdoch/PairDrop**](https://github.com/schlagmichdoch/PairDrop) | `JavaScript` | - | **+9** | ★ 12,147 | PairDrop: Transfer Files Cross-Platform. No Setup, No Signup. |
+| 8 | [**Leonxlnx/taste-skill**](https://github.com/Leonxlnx/taste-skill) | `JavaScript` | `#Agent-Skills` `#Coding-Agents` `#Local-AI` | **+520** | ★ 135,879 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
 
 > 📂 *Explore all 11 JavaScript repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
@@ -146,46 +146,46 @@ git clone https://github.com/cursor/plugins.git
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | **+2,574** | ★ 33,255 | Cursor plugin specification and official plugins |
-| 2 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) | `TypeScript` | `#Coding-Agents` | **+515** | ★ 226,674 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
-| 3 | [**CopilotKit/OpenBot**](https://github.com/CopilotKit/OpenBot) | `TypeScript` | `#Coding-Agents` | **+190** | ★ 17,181 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
-| 4 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | `TypeScript` | `#Coding-Agents` | **+73** | ★ 1,663 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。\| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. |
-| 5 | [**shinyobjectz/raea**](https://github.com/shinyobjectz/raea) | `TypeScript` | `#AI-Video` | **+1,489** | ★ 8,841 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
-| 6 | [**morluto/rea**](https://github.com/morluto/rea) | `TypeScript` | - | **+1,631** | ★ 517,562 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 7 | [**vercel-labs/skills**](https://github.com/vercel-labs/skills) | `TypeScript` | `#Agent-Skills` `#Coding-Agents` | **+127** | ★ 45,859 | The open agent skills tool - npx skills |
-| 8 | [**motiondivision/motion**](https://github.com/motiondivision/motion) | `TypeScript` | - | **+191** | ★ 37,939 | A modern animation library for React and JavaScript |
+| 1 | [**KeygraphHQ/shannon**](https://github.com/KeygraphHQ/shannon) | `TypeScript` | `#Local-AI` `#Security` | **+178** | ★ 55,922 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| 2 | [**firecrawl/firecrawl**](https://github.com/firecrawl/firecrawl) | `TypeScript` | `#Coding-Agents` | **+1,192** | ★ 227,233 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
+| 3 | [**shinyobjectz/raea**](https://github.com/shinyobjectz/raea) | `TypeScript` | `#AI-Video` | **+430** | ★ 9,368 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
+| 4 | [**Bennettxai/FounderOS**](https://github.com/Bennettxai/FounderOS) | `TypeScript` | `#Coding-Agents` | **+217** | ★ 3,236 | An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. |
+| 5 | [**cursor/plugins**](https://github.com/cursor/plugins) | `TypeScript` | `#Coding-Agents` | **+2,121** | ★ 33,873 | Cursor plugin specification and official plugins |
+| 6 | [**motiondivision/motion**](https://github.com/motiondivision/motion) | `TypeScript` | - | **+107** | ★ 37,996 | A modern animation library for React and JavaScript |
+| 7 | [**withastro/astro**](https://github.com/withastro/astro) | `TypeScript` | - | **+45** | ★ 65,108 | The web framework for content-driven websites. |
+| 8 | [**l0ng-ai/openidea**](https://github.com/l0ng-ai/openidea) | `TypeScript` | `#Coding-Agents` | **+219** | ★ 18,332 | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. |
 
-> 📂 *Explore all 17 TypeScript repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
+> 📂 *Explore all 15 TypeScript repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
 ### 🐹 Go
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) | `Go` | `#Coding-Agents` `#Local-AI` | **+635** | ★ 97,358 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
-| 2 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,678** | ★ 60,157 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 3 | [**superplanehq/superplane**](https://github.com/superplanehq/superplane) | `Go` | - | **+167** | ★ 11,209 | Open source workflow engine for building your software factory. |
-| 4 | [**runkids/skillshare**](https://github.com/runkids/skillshare) | `Go` | `#MCP` `#Agent-Skills` `#Coding-Agents` | **+30** | ★ 3,941 | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. |
-| 5 | [**Tencent/LoopForge**](https://github.com/Tencent/LoopForge) | `Go` | `#Coding-Agents` | **+48** | ★ 7,390 | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants. |
-| 6 | [**egoist/mygo**](https://github.com/egoist/mygo) | `Go` | - | **+57** | ★ 9,163 | Develop desktop apps with native UI or web frontend in Go |
-| 7 | [**RuoJi6/ARTEX**](https://github.com/RuoJi6/ARTEX) | `Go` | - | **+75** | ★ 4,655 | Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version. |
-| 8 | [**charmbracelet/lipgloss**](https://github.com/charmbracelet/lipgloss) | `Go` | - | **+4** | ★ 12,185 | Style definitions for nice terminal layouts 👄 |
+| 1 | [**hatchet-dev/hatchet**](https://github.com/hatchet-dev/hatchet) | `Go` | `#Coding-Agents` | **+22** | ★ 8,701 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
+| 2 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | `Go` | `#Security` | **+1,354** | ★ 60,867 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| 3 | [**jiwoochris/artex-global**](https://github.com/jiwoochris/artex-global) | `Go` | `#Coding-Agents` `#Security` | **+33** | ★ 7,065 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) |
+| 4 | [**meshery/meshery**](https://github.com/meshery/meshery) | `Go` | - | **+30** | ★ 12,824 | Meshery, the cloud native manager |
+| 5 | [**runkids/skillshare**](https://github.com/runkids/skillshare) | `Go` | `#MCP` `#Agent-Skills` `#Coding-Agents` | **+24** | ★ 3,950 | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. |
+| 6 | [**google-gemini/gemini-api-cli**](https://github.com/google-gemini/gemini-api-cli) | `Go` | - | **+192** | ★ 6,293 | An (experimental) CLI for the Gemini API |
+| 7 | [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow) | `Go` | `#Coding-Agents` `#Local-AI` | **+467** | ★ 97,461 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
+| 8 | [**google/osv-scanner**](https://github.com/google/osv-scanner) | `Go` | `#Local-AI` `#Security` | **+310** | ★ 12,320 | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
 
-> 📂 *Explore all 19 Go repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
+> 📂 *Explore all 20 Go repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
 ### 🦀 Rust
 
 | # | Repository | Language | Topics | Stars Today | Total Stars | Description |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | `Rust` | `#Coding-Agents` | **+1,065** | ★ 134,264 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| 2 | [**thisnick/agent-wechat**](https://github.com/thisnick/agent-wechat) | `HTML` | `#Coding-Agents` | **+1,024** | ★ 5,814 | Paused. Updates: thisnick.me/updates |
-| 3 | [**physicsdolphin/nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | `Rust` | `#Local-AI` | **+1,170** | ★ 6,412 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
-| 4 | [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) | `Rust` | `#AI-Video` | **+248** | ★ 8,600 | programmatic video rendering framework that is actually fast |
-| 5 | [**zerx-lab/FluxDown**](https://github.com/zerx-lab/FluxDown) | `Rust` | `#AI-Video` | **+119** | ★ 7,230 | Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。 |
-| 6 | [**ai-dynamo/dynamo**](https://github.com/ai-dynamo/dynamo) | `Rust` | - | **+10** | ★ 8,804 | A Datacenter Scale Distributed Inference Serving Framework |
-| 7 | [**flectar/mail**](https://github.com/flectar/mail) | `Rust` | - | **+139** | ★ 6,139 | Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. |
-| 8 | [**jub0t/Concat**](https://github.com/jub0t/Concat) | `Rust` | `#MCP` | **+308** | ★ 30,922 | The open-source CapCut alternative (with MCP). |
+| 1 | [**physicsdolphin/nv-uefi-unlocker**](https://github.com/physicsdolphin/nv-uefi-unlocker) | `Rust` | `#Local-AI` | **+1,777** | ★ 7,573 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
+| 2 | [**LadybirdBrowser/ladybird**](https://github.com/LadybirdBrowser/ladybird) | `Rust` | - | **+265** | ★ 73,315 | Truly independent web browser |
+| 3 | [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | `Rust` | `#Coding-Agents` | **+980** | ★ 134,626 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| 4 | [**longbridge/nsh**](https://github.com/longbridge/nsh) | `Rust` | - | **+96** | ★ 6,152 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
+| 5 | [**jub0t/Concat**](https://github.com/jub0t/Concat) | `Rust` | `#MCP` | **+425** | ★ 31,110 | The open-source CapCut alternative (with MCP). |
+| 6 | [**thtbee/nectarlink**](https://github.com/thtbee/nectarlink) | `Rust` | `#Local-AI` | **+128** | ★ 11,567 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
+| 7 | [**dmtrKovalenko/fframes**](https://github.com/dmtrKovalenko/fframes) | `Rust` | `#AI-Video` | **+220** | ★ 8,647 | programmatic video rendering framework that is actually fast |
+| 8 | [**harry0703/MangoDisk**](https://github.com/harry0703/MangoDisk) | `Rust` | `#Local-AI` | **+163** | ★ 8,305 | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance. |
 
-> 📂 *Explore all 14 Rust repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
+> 📂 *Explore all 9 Rust repos in [`archives/2026-12/2026-12-31.md`](archives/2026-12/2026-12-31.md)*
 
 ---
 
